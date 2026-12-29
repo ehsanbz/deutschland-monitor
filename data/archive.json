@@ -1,0 +1,1557 @@
+{
+  "schemaVersion": 1,
+  "timezone": "Europe/Berlin",
+  "asOf": null,
+  "reviewedAt": "2026-12-30",
+  "coverage": {
+    "start": "2025-01-01",
+    "mode": "selective",
+    "next": "2025-01-01"
+  },
+  "states": [
+    "Schleswig-Holstein",
+    "Hamburg",
+    "Niedersachsen",
+    "Bremen",
+    "Nordrhein-Westfalen",
+    "Hessen",
+    "Rheinland-Pfalz",
+    "Baden-Württemberg",
+    "Bayern",
+    "Saarland",
+    "Berlin",
+    "Brandenburg",
+    "Mecklenburg-Vorpommern",
+    "Sachsen",
+    "Sachsen-Anhalt",
+    "Thüringen"
+  ],
+  "records": [
+    {
+      "id": "DE-20250131-12804-be",
+      "archive": 4,
+      "eventDate": "2025-01-31",
+      "publicationDate": "2025-01-31",
+      "verifiedDate": "2026-12-30",
+      "caseId": "12804",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Zustrombegrenzungsgesetz scheitert",
+          "en": "Migration bill defeated",
+          "fa": "رد طرح محدودیت مهاجرت"
+        }
+      ],
+      "title": {
+        "de": "Zustrombegrenzungsgesetz scheitert",
+        "en": "Migration bill defeated",
+        "fa": "رد طرح محدودیت مهاجرت"
+      },
+      "summary": {
+        "de": "338 Abgeordnete stimmten für den Entwurf der Union, 349 dagegen. Fünf enthielten sich.",
+        "en": "The CDU/CSU bill received 338 votes in favour and 349 against, with five abstentions.",
+        "fa": "طرح اتحادیه با ۳۳۸ رأی موافق، ۳۴۹ مخالف و پنج ممتنع رد شد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/resource/blob/1042614/20250131_1.pdf",
+          "publishedAt": "2025-01-31",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "city": "Berlin",
+      "state": "Berlin",
+      "stateCode": "be",
+      "party": [
+        "CDU",
+        "CSU"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-sh",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Schleswig-Holstein",
+        "en": "Federal election · Schleswig-Holstein",
+        "fa": "انتخابات فدرال · Schleswig-Holstein"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-1.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Schleswig-Holstein",
+      "stateCode": "sh",
+      "scores": {
+        "CDU": 30.6,
+        "SPD": 22.6,
+        "AfD": 16.1,
+        "GRÜNE": 14.9,
+        "Die Linke": 6.1,
+        "FDP": 3.6,
+        "SSW": 3.1
+      },
+      "party": [
+        "CDU",
+        "SPD",
+        "AfD",
+        "GRÜNE",
+        "Die Linke",
+        "FDP",
+        "SSW"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-hh",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Hamburg",
+        "en": "Federal election · Hamburg",
+        "fa": "انتخابات فدرال · Hamburg"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-2.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Hamburg",
+      "stateCode": "hh",
+      "scores": {
+        "SPD": 28,
+        "CDU": 22.3,
+        "GRÜNE": 20.6,
+        "Die Linke": 12.5,
+        "AfD": 11,
+        "FDP": 3.4
+      },
+      "party": [
+        "SPD",
+        "CDU",
+        "GRÜNE",
+        "Die Linke",
+        "AfD",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-ni",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Niedersachsen",
+        "en": "Federal election · Niedersachsen",
+        "fa": "انتخابات فدرال · Niedersachsen"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-3.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Niedersachsen",
+      "stateCode": "ni",
+      "scores": {
+        "CDU": 31.1,
+        "SPD": 29.4,
+        "AfD": 17.6,
+        "GRÜNE": 9.7,
+        "Die Linke": 6.4,
+        "FDP": 3
+      },
+      "party": [
+        "CDU",
+        "SPD",
+        "AfD",
+        "GRÜNE",
+        "Die Linke",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-hb",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Bremen",
+        "en": "Federal election · Bremen",
+        "fa": "انتخابات فدرال · Bremen"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-4.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Bremen",
+      "stateCode": "hb",
+      "scores": {
+        "SPD": 27.4,
+        "CDU": 22.7,
+        "GRÜNE": 15.4,
+        "AfD": 15.2,
+        "Die Linke": 12.8,
+        "FDP": 2.8
+      },
+      "party": [
+        "SPD",
+        "CDU",
+        "GRÜNE",
+        "AfD",
+        "Die Linke",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-nw",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Nordrhein-Westfalen",
+        "en": "Federal election · Nordrhein-Westfalen",
+        "fa": "انتخابات فدرال · Nordrhein-Westfalen"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-5.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Nordrhein-Westfalen",
+      "stateCode": "nw",
+      "scores": {
+        "CDU": 34,
+        "SPD": 25.1,
+        "AfD": 16.4,
+        "GRÜNE": 11.7,
+        "Die Linke": 6.8,
+        "FDP": 3.3
+      },
+      "party": [
+        "CDU",
+        "SPD",
+        "AfD",
+        "GRÜNE",
+        "Die Linke",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-he",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Hessen",
+        "en": "Federal election · Hessen",
+        "fa": "انتخابات فدرال · Hessen"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-6.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Hessen",
+      "stateCode": "he",
+      "scores": {
+        "CDU": 32.3,
+        "SPD": 23.6,
+        "AfD": 17.7,
+        "GRÜNE": 11.5,
+        "Die Linke": 7.2,
+        "FDP": 3.6
+      },
+      "party": [
+        "CDU",
+        "SPD",
+        "AfD",
+        "GRÜNE",
+        "Die Linke",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-rp",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Rheinland-Pfalz",
+        "en": "Federal election · Rheinland-Pfalz",
+        "fa": "انتخابات فدرال · Rheinland-Pfalz"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-7.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Rheinland-Pfalz",
+      "stateCode": "rp",
+      "scores": {
+        "CDU": 33.6,
+        "SPD": 23.2,
+        "AfD": 19.2,
+        "GRÜNE": 8.3,
+        "Die Linke": 5,
+        "FDP": 3.4
+      },
+      "party": [
+        "CDU",
+        "SPD",
+        "AfD",
+        "GRÜNE",
+        "Die Linke",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-bw",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Baden-Württemberg",
+        "en": "Federal election · Baden-Württemberg",
+        "fa": "انتخابات فدرال · Baden-Württemberg"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-8.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Baden-Württemberg",
+      "stateCode": "bw",
+      "scores": {
+        "CDU": 36,
+        "AfD": 19.4,
+        "SPD": 15.8,
+        "GRÜNE": 14,
+        "Die Linke": 5.7,
+        "FDP": 4.3
+      },
+      "party": [
+        "CDU",
+        "AfD",
+        "SPD",
+        "GRÜNE",
+        "Die Linke",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-by",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Bayern",
+        "en": "Federal election · Bayern",
+        "fa": "انتخابات فدرال · Bayern"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-9.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Bayern",
+      "stateCode": "by",
+      "scores": {
+        "CSU": 41.2,
+        "AfD": 17.4,
+        "SPD": 12.8,
+        "GRÜNE": 12.2,
+        "Die Linke": 4.6,
+        "FDP": 3.1
+      },
+      "party": [
+        "CSU",
+        "AfD",
+        "SPD",
+        "GRÜNE",
+        "Die Linke",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-sl",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Saarland",
+        "en": "Federal election · Saarland",
+        "fa": "انتخابات فدرال · Saarland"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-10.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Saarland",
+      "stateCode": "sl",
+      "scores": {
+        "SPD": 29.9,
+        "CDU": 29.6,
+        "AfD": 21.6,
+        "Die Linke": 6.9,
+        "GRÜNE": 5.1,
+        "FDP": 3.5
+      },
+      "party": [
+        "SPD",
+        "CDU",
+        "AfD",
+        "Die Linke",
+        "GRÜNE",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-be",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Berlin",
+        "en": "Federal election · Berlin",
+        "fa": "انتخابات فدرال · Berlin"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-11.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Berlin",
+      "stateCode": "be",
+      "scores": {
+        "Die Linke": 21.8,
+        "CDU": 21.3,
+        "GRÜNE": 17.4,
+        "SPD": 16.8,
+        "AfD": 15.2,
+        "FDP": 2.7
+      },
+      "party": [
+        "Die Linke",
+        "CDU",
+        "GRÜNE",
+        "SPD",
+        "AfD",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-bb",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Brandenburg",
+        "en": "Federal election · Brandenburg",
+        "fa": "انتخابات فدرال · Brandenburg"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-12.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Brandenburg",
+      "stateCode": "bb",
+      "scores": {
+        "AfD": 34.4,
+        "SPD": 20.5,
+        "CDU": 20.2,
+        "Die Linke": 11.5,
+        "GRÜNE": 5.2,
+        "FDP": 2.7
+      },
+      "party": [
+        "AfD",
+        "SPD",
+        "CDU",
+        "Die Linke",
+        "GRÜNE",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-mv",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Mecklenburg-Vorpommern",
+        "en": "Federal election · Mecklenburg-Vorpommern",
+        "fa": "انتخابات فدرال · Mecklenburg-Vorpommern"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-13.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Mecklenburg-Vorpommern",
+      "stateCode": "mv",
+      "scores": {
+        "AfD": 37,
+        "CDU": 20.2,
+        "SPD": 17.6,
+        "Die Linke": 14.2,
+        "GRÜNE": 3.6,
+        "FDP": 2.9
+      },
+      "party": [
+        "AfD",
+        "CDU",
+        "SPD",
+        "Die Linke",
+        "GRÜNE",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-sn",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Sachsen",
+        "en": "Federal election · Sachsen",
+        "fa": "انتخابات فدرال · Sachsen"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-14.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Sachsen",
+      "stateCode": "sn",
+      "scores": {
+        "AfD": 38.5,
+        "CDU": 23.9,
+        "Die Linke": 12.8,
+        "SPD": 9.7,
+        "GRÜNE": 5,
+        "FDP": 2.7
+      },
+      "party": [
+        "AfD",
+        "CDU",
+        "Die Linke",
+        "SPD",
+        "GRÜNE",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-st",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Sachsen-Anhalt",
+        "en": "Federal election · Sachsen-Anhalt",
+        "fa": "انتخابات فدرال · Sachsen-Anhalt"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-15.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Sachsen-Anhalt",
+      "stateCode": "st",
+      "scores": {
+        "AfD": 38.8,
+        "CDU": 23.5,
+        "SPD": 13.8,
+        "Die Linke": 12.5,
+        "GRÜNE": 3.7,
+        "FDP": 2.8
+      },
+      "party": [
+        "AfD",
+        "CDU",
+        "SPD",
+        "Die Linke",
+        "GRÜNE",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250223-BTW25-th",
+      "archive": 9,
+      "eventDate": "2025-02-23",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "election",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Bundestagswahl · Thüringen",
+        "en": "Federal election · Thüringen",
+        "fa": "انتخابات فدرال · Thüringen"
+      },
+      "summary": {
+        "de": "Zweitstimmen, endgültiges Ergebnis",
+        "en": "Final second-vote shares",
+        "fa": "سهم نهایی آرای دوم"
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/bundestagswahlen/2025/ergebnisse/bund-99/land-16.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Thüringen",
+      "stateCode": "th",
+      "scores": {
+        "AfD": 38.7,
+        "CDU": 20.6,
+        "Die Linke": 15.9,
+        "SPD": 10,
+        "GRÜNE": 2.8,
+        "FDP": 2.1
+      },
+      "party": [
+        "AfD",
+        "CDU",
+        "Die Linke",
+        "SPD",
+        "GRÜNE",
+        "FDP"
+      ]
+    },
+    {
+      "id": "DE-20250314-BTW25-2",
+      "archive": 2,
+      "eventDate": "2025-03-14",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BTW25",
+      "eventType": "result",
+      "institution": "Bundeswahlleiterin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Endergebnis der Bundestagswahl",
+          "en": "Federal election result certified",
+          "fa": "نتیجه نهایی انتخابات فدرال"
+        }
+      ],
+      "title": {
+        "de": "Endergebnis der Bundestagswahl",
+        "en": "Federal election result certified",
+        "fa": "نتیجه نهایی انتخابات فدرال"
+      },
+      "summary": {
+        "de": "Der Bundeswahlausschuss stellte das Ergebnis vom 23. Februar fest. Die Beteiligung lag bei 82,5 %.",
+        "en": "The federal committee confirmed the February 23 result. Turnout reached 82.5%.",
+        "fa": "کمیته فدرال نتیجه انتخابات ۲۳ فوریه را تأیید کرد. مشارکت ۸۲٫۵ درصد بود."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswahlleiterin",
+          "url": "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/29_25_endgueltiges-ergebnis.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ]
+    },
+    {
+      "id": "DE-20250316-15096-be",
+      "archive": 10,
+      "eventDate": "2025-03-16",
+      "publicationDate": "2025-03-16",
+      "verifiedDate": "2026-12-30",
+      "caseId": "15096",
+      "eventType": "committee",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Haushaltsausschuss ändert Finanzpaket",
+          "en": "Budget committee amends fiscal package",
+          "fa": "اصلاح بسته مالی در کمیسیون بودجه"
+        }
+      ],
+      "title": {
+        "de": "Haushaltsausschuss ändert Finanzpaket",
+        "en": "Budget committee amends fiscal package",
+        "fa": "اصلاح بسته مالی در کمیسیون بودجه"
+      },
+      "summary": {
+        "de": "SPD, Union und Grüne trugen die geänderte Vorlage zur Grundgesetzänderung im Ausschuss mit.",
+        "en": "SPD, CDU/CSU and Greens backed the revised constitutional proposal in committee.",
+        "fa": "نمایندگان سوسیال‌دموکرات، اتحادیه و سبزها در کمیسیون از پیشنهاد اصلاح قانون اساسی حمایت کردند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw11-pa-haushalt-sonntag-1056790",
+          "publishedAt": "2025-03-16",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "city": "Berlin",
+      "state": "Berlin",
+      "stateCode": "be",
+      "party": [
+        "SPD",
+        "CDU",
+        "CSU",
+        "GRÜNE"
+      ]
+    },
+    {
+      "id": "DE-20250318-15096-be",
+      "archive": 10,
+      "eventDate": "2025-03-18",
+      "publicationDate": "2025-03-18",
+      "verifiedDate": "2026-12-30",
+      "caseId": "15096",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Bundestag billigt Grundgesetzänderung",
+          "en": "Parliament backs constitutional amendment",
+          "fa": "تصویب اصلاح قانون اساسی در بوندستاگ"
+        }
+      ],
+      "title": {
+        "de": "Bundestag billigt Grundgesetzänderung",
+        "en": "Parliament backs constitutional amendment",
+        "fa": "تصویب اصلاح قانون اساسی در بوندستاگ"
+      },
+      "summary": {
+        "de": "512 Ja- und 206 Nein-Stimmen für neue Kreditregeln. Die Zustimmung des Bundesrats stand noch aus.",
+        "en": "The borrowing reform passed 512–206. Bundesrat approval was still pending.",
+        "fa": "اصلاح قواعد استقراض با ۵۱۲ رأی موافق و ۲۰۶ مخالف تصویب شد. موافقت بوندسرات هنوز لازم بود."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw11-pa-haushalt-sonntag-1056790",
+          "publishedAt": "2025-03-18",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "city": "Berlin",
+      "state": "Berlin",
+      "stateCode": "be"
+    },
+    {
+      "id": "DE-20250506-KW25-be",
+      "archive": 1,
+      "eventDate": "2025-05-06",
+      "publicationDate": "2025-05-06",
+      "verifiedDate": "2026-12-30",
+      "caseId": "KW25",
+      "eventType": "election",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Merz im zweiten Wahlgang gewählt",
+          "en": "Merz elected on second ballot",
+          "fa": "انتخاب مرتس در دور دوم"
+        }
+      ],
+      "title": {
+        "de": "Merz im zweiten Wahlgang gewählt",
+        "en": "Merz elected on second ballot",
+        "fa": "انتخاب مرتس در دور دوم"
+      },
+      "summary": {
+        "de": "Friedrich Merz erhielt 325 von 618 abgegebenen Stimmen. Im ersten Wahlgang hatte die Mehrheit gefehlt.",
+        "en": "Friedrich Merz secured 325 of 618 votes cast after falling short in the first round.",
+        "fa": "فریدریش مرتس پس از ناکامی در دور اول، ۳۲۵ رأی از ۶۱۸ رأی را کسب کرد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw19-de-kanzlerwahl-1062470",
+          "publishedAt": "2025-05-06",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "city": "Berlin",
+      "state": "Berlin",
+      "stateCode": "be",
+      "actor": "Friedrich Merz",
+      "role": {
+        "de": "Zum Bundeskanzler gewählt",
+        "en": "Chancellor-elect",
+        "fa": "منتخب برای صدراعظمی"
+      },
+      "party": [
+        "CDU"
+      ]
+    },
+    {
+      "id": "DE-20250520-RU17-5",
+      "archive": 5,
+      "eventDate": "2025-05-20",
+      "publicationDate": "2025-05-20",
+      "verifiedDate": "2026-12-30",
+      "caseId": "RU17",
+      "eventType": "decision",
+      "institution": "Rat der EU",
+      "country": "",
+      "topics": [
+        {
+          "de": "EU verschärft Russland-Sanktionen",
+          "en": "EU tightens Russia sanctions",
+          "fa": "تشدید تحریم‌های روسیه"
+        }
+      ],
+      "title": {
+        "de": "EU verschärft Russland-Sanktionen",
+        "en": "EU tightens Russia sanctions",
+        "fa": "تشدید تحریم‌های روسیه"
+      },
+      "summary": {
+        "de": "Das 17. Paket zielt auf Energieerlöse und den Zugang zu Militärtechnik im Krieg gegen die Ukraine.",
+        "en": "The 17th package targets energy revenues and access to military technology in the war against Ukraine.",
+        "fa": "بسته هفدهم درآمد انرژی و دسترسی به فناوری نظامی در جنگ علیه اوکراین را هدف گرفت."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Rat der EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2025/05/20/russia-s-war-of-aggression-against-ukraine-eu-agrees-17th-package-of-sanctions/",
+          "publishedAt": "2025-05-20",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "mentions": [
+        "RU",
+        "UA",
+        "DE"
+      ]
+    },
+    {
+      "id": "DE-20250625-NATO35-6",
+      "archive": 6,
+      "eventDate": "2025-06-25",
+      "publicationDate": "2025-06-25",
+      "verifiedDate": "2026-12-30",
+      "caseId": "NATO35",
+      "eventType": "pledge",
+      "institution": "NATO",
+      "country": "NL",
+      "topics": [
+        {
+          "de": "NATO setzt Ausgabenziel für 2035",
+          "en": "NATO sets 2035 spending target",
+          "fa": "هدف هزینه‌های ناتو برای ۲۰۳۵"
+        }
+      ],
+      "title": {
+        "de": "NATO setzt Ausgabenziel für 2035",
+        "en": "NATO sets 2035 spending target",
+        "fa": "هدف هزینه‌های ناتو برای ۲۰۳۵"
+      },
+      "summary": {
+        "de": "Das Bündnis vereinbarte 5 % des BIP für Verteidigung und sicherheitsbezogene Aufgaben. Das Ziel umfasst zwei Ausgabenkategorien.",
+        "en": "Allies pledged 5% of GDP across two spending categories covering defence and related security needs.",
+        "fa": "متحدان متعهد شدند پنج درصد تولید ناخالص داخلی را در دو بخش دفاع و امنیت مرتبط هزینه کنند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "NATO",
+          "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration",
+          "publishedAt": "2025-06-25",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "city": "Den Haag",
+      "mentions": [
+        "DE"
+      ],
+      "originalQuote": "Allies commit to invest 5% of GDP annually",
+      "quoteLanguage": "en"
+    },
+    {
+      "id": "DE-20260306-POWER25-7",
+      "archive": 7,
+      "eventDate": "2026-03-06",
+      "publicationDate": "2026-03-06",
+      "verifiedDate": "2026-12-30",
+      "caseId": "POWER25",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Erneuerbare liefern die Mehrheit des Netzstroms",
+          "en": "Renewables supply most domestic grid input",
+          "fa": "سهم غالب تجدیدپذیرها در برق شبکه"
+        }
+      ],
+      "title": {
+        "de": "Erneuerbare liefern die Mehrheit des Netzstroms",
+        "en": "Renewables supply most domestic grid input",
+        "fa": "سهم غالب تجدیدپذیرها در برق شبکه"
+      },
+      "summary": {
+        "de": "58,6 % des 2025 im Inland erzeugten und eingespeisten Stroms kamen aus erneuerbaren Quellen, nach 59,5 % im Vorjahr.",
+        "en": "Renewables supplied 58.6% of domestic electricity fed into the grid in 2025, down from 59.5%.",
+        "fa": "سهم منابع تجدیدپذیر در برق تولید داخل و تزریق‌شده به شبکه از ۵۹٫۵ درصد به ۵۸٫۶ درصد در سال ۲۰۲۵ رسید."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_073_43312.html",
+          "publishedAt": "2026-03-06",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20260616-POP25-8",
+      "archive": 8,
+      "eventDate": "2026-06-16",
+      "publicationDate": "2026-06-16",
+      "verifiedDate": "2026-12-30",
+      "caseId": "POP25",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Bevölkerung sinkt um 110.000",
+          "en": "Population falls by 110,000",
+          "fa": "کاهش ۱۱۰ هزار نفری جمعیت"
+        }
+      ],
+      "title": {
+        "de": "Bevölkerung sinkt um 110.000",
+        "en": "Population falls by 110,000",
+        "fa": "کاهش ۱۱۰ هزار نفری جمعیت"
+      },
+      "summary": {
+        "de": "Ende 2025 lebten rund 83,5 Millionen Menschen in Deutschland. Der Wanderungsüberschuss verringerte sich.",
+        "en": "Germany had about 83.5 million residents at year-end 2025. Net migration declined.",
+        "fa": "در پایان ۲۰۲۵ جمعیت آلمان حدود ۸۳٫۵ میلیون نفر بود. خالص مهاجرت کاهش یافت."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_203_124.html",
+          "publishedAt": "2026-06-16",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20260225-GDP25-3",
+      "archive": 3,
+      "eventDate": "2026-02-25",
+      "publicationDate": "2026-02-25",
+      "verifiedDate": "2026-12-30",
+      "caseId": "GDP25",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "BIP steigt zum Jahresende",
+          "en": "GDP rises at year-end",
+          "fa": "رشد اقتصاد در پایان سال"
+        }
+      ],
+      "title": {
+        "de": "BIP steigt zum Jahresende",
+        "en": "GDP rises at year-end",
+        "fa": "رشد اقتصاد در پایان سال"
+      },
+      "summary": {
+        "de": "Das reale BIP wuchs im vierten Quartal 2025 gegenüber dem Vorquartal um 0,3 %. Private und staatliche Konsumausgaben trugen dazu bei.",
+        "en": "Real GDP grew 0.3% quarter on quarter in Q4 2025, supported by household and government consumption.",
+        "fa": "در فصل چهارم ۲۰۲۵ تولید ناخالص داخلی واقعی نسبت به فصل قبل ۰٫۳ درصد افزایش یافت. مصرف خانوار و دولت به رشد کمک کرد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_059_811.html",
+          "publishedAt": "2026-02-25",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2025 Q4",
+        "value": 0.3,
+        "unit": "%",
+        "revision": "Korrektur / Correction / اصلاح"
+      }
+    },
+    {
+      "id": "DE-20261210-CPI11-3",
+      "archive": 3,
+      "eventDate": "2026-12-10",
+      "publicationDate": "2026-12-10",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI11",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation im November bei 2,6 %",
+          "en": "November inflation at 2.6%",
+          "fa": "تورم نوامبر به ۲٫۶ درصد رسید"
+        }
+      ],
+      "title": {
+        "de": "Inflation im November bei 2,6 %",
+        "en": "November inflation at 2.6%",
+        "fa": "تورم نوامبر به ۲٫۶ درصد رسید"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,6 % über November 2025. Kraftstoffe verteuerten sich im Jahresvergleich um 19,8 %.",
+        "en": "Consumer prices rose 2.6% from November 2025. Motor fuel prices were 19.8% higher year on year.",
+        "fa": "قیمت مصرف‌کننده نسبت به نوامبر ۲۰۲۵ به میزان ۲٫۶ درصد و قیمت سوخت خودرو ۱۹٫۸ درصد افزایش یافت."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/12/PD26_429_611.html",
+          "publishedAt": "2026-12-10",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "indicator": {
+        "period": "2026-11",
+        "value": 2.6,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20261229-10017-be",
+      "archive": 7,
+      "eventDate": "2026-12-29",
+      "publicationDate": "2026-12-29",
+      "verifiedDate": "2026-12-30",
+      "caseId": "10017",
+      "eventType": "inquiry",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wer soll Fernwärmepreise prüfen?",
+          "en": "Who should review district heating prices?",
+          "fa": "چه نهادی بر قیمت گرمایش شهری نظارت خواهد کرد؟"
+        }
+      ],
+      "title": {
+        "de": "Wer soll Fernwärmepreise prüfen?",
+        "en": "Who should review district heating prices?",
+        "fa": "چه نهادی بر قیمت گرمایش شهری نظارت خواهد کرد؟"
+      },
+      "summary": {
+        "de": "Der Bundestag berichtet über eine Anfrage der AfD zum geplanten Wärmenetzgesetz. Die Fraktion fragt nach der zuständigen Behörde und den Prüfkriterien.",
+        "en": "Parliament reported an AfD inquiry about the planned heat network law. The group asked which agency would review prices and what criteria it would use.",
+        "fa": "بوندستاگ از پرسش فراکسیون AfD درباره طرح قانون شبکه گرمایش خبر داد. این فراکسیون خواستار توضیح درباره نهاد مسئول بررسی قیمت‌ها و معیارهای آن شد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1247418",
+          "publishedAt": "2026-12-29",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "city": "Berlin",
+      "state": "Berlin",
+      "stateCode": "be",
+      "party": [
+        "AfD"
+      ]
+    }
+  ]
+}

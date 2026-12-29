@@ -1,0 +1,1 @@
+exclude: [scripts, node_modules, preview, AGENTS.md, DEPLOYMENT.md, RESEARCH.md, README.md, seed.mjs]
