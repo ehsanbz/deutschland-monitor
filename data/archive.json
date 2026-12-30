@@ -1552,6 +1552,2400 @@
       "party": [
         "AfD"
       ]
+    },
+    {
+      "id": "DE-20250101-MINWAGE-01",
+      "archive": 8,
+      "eventDate": "2025-01-01",
+      "publicationDate": "2025-01-03",
+      "verifiedDate": "2026-12-30",
+      "caseId": "MINWAGE",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Mindestlohn",
+          "en": "Minimum wage",
+          "fa": "حداقل دستمزد"
+        }
+      ],
+      "title": {
+        "de": "Mindestlohn steigt auf 12,82 Euro",
+        "en": "Minimum wage rises to €12.82",
+        "fa": "افزایش حداقل دستمزد به ۱۲٫۸۲ یورو"
+      },
+      "summary": {
+        "de": "Der gesetzliche Bruttostundenlohn steigt um 41 Cent gegenüber 2024.",
+        "en": "The statutory gross hourly minimum rose by 41 cents from 2024.",
+        "fa": "حداقل دستمزد ناخالص ساعتی نسبت به ۲۰۲۴ به میزان ۴۱ سنت افزایش یافت."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-januar-2025-2324594",
+          "publishedAt": "2025-01-03",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20250101-HOUSING-01",
+      "archive": 8,
+      "eventDate": "2025-01-01",
+      "publicationDate": "2025-01-03",
+      "verifiedDate": "2026-12-30",
+      "caseId": "HOUSING",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Höheres Wohngeld",
+          "en": "Housing benefit rises",
+          "fa": "افزایش کمک‌هزینه مسکن"
+        }
+      ],
+      "title": {
+        "de": "Höheres Wohngeld",
+        "en": "Housing benefit rises",
+        "fa": "افزایش کمک‌هزینه مسکن"
+      },
+      "summary": {
+        "de": "Die Anpassung an Preise und Mieten erhöht das Wohngeld im Schnitt um etwa 30 Euro monatlich.",
+        "en": "Adjusting for prices and rents raised monthly benefits by about €30 on average.",
+        "fa": "تعدیل بر اساس قیمت‌ها و اجاره‌بها کمک ماهانه را به طور میانگین حدود ۳۰ یورو افزایش داد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-januar-2025-2324594",
+          "publishedAt": "2025-01-03",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20250129-MOTION25-01",
+      "archive": 4,
+      "eventDate": "2025-01-29",
+      "publicationDate": "2025-01-29",
+      "verifiedDate": "2026-12-30",
+      "caseId": "MOTION25",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Mehrheit für Migrationsantrag der Union",
+          "en": "Union migration motion passes",
+          "fa": "تصویب پیشنهاد مهاجرتی اتحادیه"
+        }
+      ],
+      "title": {
+        "de": "Mehrheit für Migrationsantrag der Union",
+        "en": "Union migration motion passes",
+        "fa": "تصویب پیشنهاد مهاجرتی اتحادیه"
+      },
+      "summary": {
+        "de": "348 Abgeordnete stimmten dafür, 344 dagegen. Die Entschließung bindet die Regierung rechtlich nicht.",
+        "en": "The vote was 348 to 344. The resolution imposes no legal obligation on the government.",
+        "fa": "قطعنامه با ۳۴۸ رأی موافق و ۳۴۴ مخالف تصویب شد و برای دولت الزام حقوقی ندارد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw05-de-regierungserklaerung-1041594",
+          "publishedAt": "2025-01-29",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be",
+      "party": [
+        "CDU",
+        "CSU"
+      ]
+    },
+    {
+      "id": "DE-20250325-PRES25-01",
+      "archive": 2,
+      "eventDate": "2025-03-25",
+      "publicationDate": "2025-03-25",
+      "verifiedDate": "2026-12-30",
+      "caseId": "PRES25",
+      "eventType": "election",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Klöckner wird Bundestagspräsidentin",
+          "en": "Klöckner elected Bundestag president",
+          "fa": "انتخاب کلوکنر به ریاست بوندستاگ"
+        }
+      ],
+      "title": {
+        "de": "Klöckner wird Bundestagspräsidentin",
+        "en": "Klöckner elected Bundestag president",
+        "fa": "انتخاب کلوکنر به ریاست بوندستاگ"
+      },
+      "summary": {
+        "de": "In der konstituierenden Sitzung wählten die Abgeordneten Julia Klöckner aus Rheinland-Pfalz.",
+        "en": "Members elected Julia Klöckner of Rhineland-Palatinate at their inaugural sitting.",
+        "fa": "نمایندگان در جلسه افتتاحیه یولیا کلوکنر از راینلاند فالتس را به ریاست برگزیدند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw13-de-konstituierung-bericht-1058004",
+          "publishedAt": "2025-03-25",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be",
+      "actor": "Julia Klöckner",
+      "role": {
+        "de": "Bundestagspräsidentin",
+        "en": "Bundestag president",
+        "fa": "رئیس بوندستاگ"
+      },
+      "party": [
+        "CDU"
+      ]
+    },
+    {
+      "id": "DE-20250409-COAL25-01",
+      "archive": 1,
+      "eventDate": "2025-04-09",
+      "publicationDate": "2025-05-06",
+      "verifiedDate": "2026-12-30",
+      "caseId": "COAL25",
+      "eventType": "statement",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Koalition",
+          "en": "Coalition",
+          "fa": "ائتلاف"
+        }
+      ],
+      "title": {
+        "de": "Koalitionsvertrag vorgestellt",
+        "en": "Coalition agreement presented",
+        "fa": "معرفی توافق ائتلافی"
+      },
+      "summary": {
+        "de": "Union und SPD stellten ihre Vereinbarung für die 21. Wahlperiode vor. Die Unterschriften folgten im Mai.",
+        "en": "CDU/CSU and SPD presented their agreement for the 21st parliamentary term. They signed it in May.",
+        "fa": "اتحادیه و حزب سوسیال‌دموکرات توافق دوره بیست‌ویکم پارلمان را معرفی کردند و در ماه مه به امضا رساندند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/suche/koalitionsvertrag-2025-2340970",
+          "publishedAt": "2025-05-06",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "party": [
+        "CDU",
+        "CSU",
+        "SPD"
+      ]
+    },
+    {
+      "id": "DE-20250505-COAL25-01",
+      "archive": 1,
+      "eventDate": "2025-05-05",
+      "publicationDate": "2025-05-06",
+      "verifiedDate": "2026-12-30",
+      "caseId": "COAL25",
+      "eventType": "decision",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Koalition",
+          "en": "Coalition",
+          "fa": "ائتلاف"
+        }
+      ],
+      "title": {
+        "de": "Koalitionspartner unterzeichnen Vertrag",
+        "en": "Coalition partners sign agreement",
+        "fa": "امضای توافق ائتلاف"
+      },
+      "summary": {
+        "de": "CDU, CSU und SPD unterzeichneten den im April vorgestellten Vertrag „Verantwortung für Deutschland“.",
+        "en": "CDU, CSU and SPD signed the agreement they had presented in April.",
+        "fa": "احزاب CDU، CSU و SPD توافقی را که در آوریل معرفی کرده بودند امضا کردند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/suche/koalitionsvertrag-2025-2340970",
+          "publishedAt": "2025-05-06",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "party": [
+        "CDU",
+        "CSU",
+        "SPD"
+      ]
+    },
+    {
+      "id": "DE-20250514-COAL25-01",
+      "archive": 1,
+      "eventDate": "2025-05-14",
+      "publicationDate": "2025-05-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "COAL25",
+      "eventType": "statement",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Koalition",
+          "en": "Coalition",
+          "fa": "ائتلاف"
+        }
+      ],
+      "title": {
+        "de": "Erste Regierungserklärung von Merz",
+        "en": "Merz delivers first government statement",
+        "fa": "نخستین بیانیه دولتی مرتس"
+      },
+      "summary": {
+        "de": "Mit der Rede des Kanzlers begann die dreitägige Aussprache zum Programm der Koalition.",
+        "en": "The chancellor’s speech opened three days ofDebate on the coalition programme.",
+        "fa": "سخنرانی صدراعظم آغازگر سه روز بحث درباره برنامه ائتلاف بود."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw20-de-regierungserklaerung-merz-1064956",
+          "publishedAt": "2025-05-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be",
+      "actor": "Friedrich Merz",
+      "role": {
+        "de": "Bundeskanzler",
+        "en": "Chancellor",
+        "fa": "صدراعظم"
+      },
+      "party": [
+        "CDU"
+      ]
+    },
+    {
+      "id": "DE-20250605-INV25-01",
+      "archive": 3,
+      "eventDate": "2025-06-05",
+      "publicationDate": "2025-06-05",
+      "verifiedDate": "2026-12-30",
+      "caseId": "INV25",
+      "eventType": "statement",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Investitionen",
+          "en": "Investment",
+          "fa": "سرمایه‌گذاری"
+        }
+      ],
+      "title": {
+        "de": "Debatte über Steueranreize",
+        "en": " debate on tax incentives",
+        "fa": "بحث درباره مشوق‌های مالیاتی"
+      },
+      "summary": {
+        "de": "Union und SPD stellten einen Gesetzentwurf zur Förderung von Investitionen zur Debatte.",
+        "en": "CDU/CSU and SPD brought a bill on tax incentives for investment to parliament.",
+        "fa": "اتحادیه و حزب سوسیال‌دموکرات لایحه مشوق‌های مالیاتی برای سرمایه‌گذاری را به بحث گذاشتند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw23-de-investitionssofortprogramm-1083898",
+          "publishedAt": "2025-06-05",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be",
+      "party": [
+        "CDU",
+        "CSU",
+        "SPD"
+      ]
+    },
+    {
+      "id": "DE-20250623-FAMILY25-01",
+      "archive": 4,
+      "eventDate": "2025-06-23",
+      "publicationDate": "2025-06-23",
+      "verifiedDate": "2026-12-30",
+      "caseId": "FAMILY25",
+      "eventType": "committee",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Anhörung zum Familiennachzug",
+          "en": "Hearing on family reunification",
+          "fa": "جلسه بررسی پیوستن خانواده"
+        }
+      ],
+      "title": {
+        "de": "Anhörung zum Familiennachzug",
+        "en": "Hearing on family reunification",
+        "fa": "جلسه بررسی پیوستن خانواده"
+      },
+      "summary": {
+        "de": "Sachverständige waren über die geplante zweijährige Aussetzung für subsidiär Schutzberechtigte uneins. Härtefälle sollten ausgenommen bleiben.",
+        "en": "Experts disagreed on a proposed two-year suspension for people with subsidiary protection. The bill allowed hardship exceptions.",
+        "fa": "کارشناسان درباره تعلیق دوساله پیوستن خانواده افراد دارای حمایت فرعی اختلاف نظر داشتند. طرح برای شرایط بسیار دشوار استثنا قائل بود."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw26-de-familiennachzug-1084812",
+          "publishedAt": "2025-06-23",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be",
+      "party": [
+        "CDU",
+        "CSU",
+        "SPD"
+      ]
+    },
+    {
+      "id": "DE-20250626-INV25-01",
+      "archive": 3,
+      "eventDate": "2025-06-26",
+      "publicationDate": "2025-06-26",
+      "verifiedDate": "2026-12-30",
+      "caseId": "INV25",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Investitionen",
+          "en": "Investment",
+          "fa": "سرمایه‌گذاری"
+        }
+      ],
+      "title": {
+        "de": "Bundestag beschließt Investitionsprogramm",
+        "en": "Bundestag approves investment incentives",
+        "fa": "تصویب مشوق‌های سرمایه‌گذاری"
+      },
+      "summary": {
+        "de": "Nach der Debatte Anfang Juni stimmte der Bundestag dem steuerlichen Investitionsprogramm der Koalition zu.",
+        "en": "Following the early June debate, MPs approved the coalition’s investment tax bill.",
+        "fa": "پس از بحث اوایل ژوئن، نمایندگان به لایحه مشوق‌های مالیاتی ائتلاف رأی مثبت دادند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw23-de-investitionssofortprogramm-1083898",
+          "publishedAt": "2025-06-26",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be",
+      "party": [
+        "CDU",
+        "CSU",
+        "SPD"
+      ]
+    },
+    {
+      "id": "DE-20250918-BUDGET25-01",
+      "archive": 2,
+      "eventDate": "2025-09-18",
+      "publicationDate": "2025-09-18",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BUDGET25",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Bundeshaushalt 2025 beschlossen",
+          "en": "Federal budget for 2025 approved",
+          "fa": "تصویب بودجه فدرال ۲۰۲۵"
+        }
+      ],
+      "title": {
+        "de": "Bundeshaushalt 2025 beschlossen",
+        "en": "Federal budget for 2025 approved",
+        "fa": "تصویب بودجه فدرال ۲۰۲۵"
+      },
+      "summary": {
+        "de": "Der Bundestag bewilligte Ausgaben von 502,55 Milliarden Euro, 5,4 Prozent mehr als 2024.",
+        "en": "Parliament approved €502.55 billion in spending, 5.4% more than in 2024.",
+        "fa": "پارلمان هزینه‌ای معادل ۵۰۲٫۵۵ میلیارد یورو تصویب کرد که ۵٫۴ درصد بیش از ۲۰۲۴ است."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw36-pa-haushalt-bereinigung-1107102",
+          "publishedAt": "2025-09-18",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be"
+    },
+    {
+      "id": "DE-20250925-COURT25-01",
+      "archive": 10,
+      "eventDate": "2025-09-25",
+      "publicationDate": "2025-09-25",
+      "verifiedDate": "2026-12-30",
+      "caseId": "COURT25",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Drei Richterstellen neu besetzt",
+          "en": "Three constitutional judges elected",
+          "fa": "انتخاب سه قاضی دادگاه قانون اساسی"
+        }
+      ],
+      "title": {
+        "de": "Drei Richterstellen neu besetzt",
+        "en": "Three constitutional judges elected",
+        "fa": "انتخاب سه قاضی دادگاه قانون اساسی"
+      },
+      "summary": {
+        "de": "Der Bundestag wählte Günter Spinner, Ann-Katrin Kaufhold und Sigrid Emmenegger an das Bundesverfassungsgericht.",
+        "en": "MPs elected Günter Spinner, Ann-Katrin Kaufhold and Sigrid Emmenegger to the Federal Constitutional Court.",
+        "fa": "بوندستاگ گونتر اشپینر، آن‌کاترین کافهولد و زیگرید امنگر را برای دادگاه قانون اساسی فدرال برگزید."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw39-de-richterwahl-1110154",
+          "publishedAt": "2025-09-25",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be"
+    },
+    {
+      "id": "DE-20251008-CIT25-01",
+      "archive": 4,
+      "eventDate": "2025-10-08",
+      "publicationDate": "2025-10-08",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CIT25",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Votum gegen Einbürgerung nach drei Jahren",
+          "en": "Vote to remove three-year citizenship route",
+          "fa": "رأی به حذف مسیر سه‌ساله تابعیت"
+        }
+      ],
+      "title": {
+        "de": "Votum gegen Einbürgerung nach drei Jahren",
+        "en": "Vote to remove three-year citizenship route",
+        "fa": "رأی به حذف مسیر سه‌ساله تابعیت"
+      },
+      "summary": {
+        "de": "450 Abgeordnete stimmten für die Streichung der 2024 eingeführten Regelung, 134 dagegen. Zwei enthielten sich.",
+        "en": "MPs voted 450 to 134 to repeal the route introduced in 2024. Two abstained.",
+        "fa": "نمایندگان با ۴۵۰ رأی موافق، ۱۳۴ مخالف و دو ممتنع به حذف مقررات مصوب ۲۰۲۴ رأی دادند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung/?id=962",
+          "publishedAt": "2025-10-08",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be"
+    },
+    {
+      "id": "DE-20251023-RUSAN-01",
+      "archive": 5,
+      "eventDate": "2025-10-23",
+      "publicationDate": "2025-10-23",
+      "verifiedDate": "2026-12-30",
+      "caseId": "RUSAN",
+      "eventType": "decision",
+      "institution": "Rat der EU",
+      "country": "",
+      "topics": [
+        {
+          "de": "Sanktionen",
+          "en": "Sanctions",
+          "fa": "تحریم‌ها"
+        }
+      ],
+      "title": {
+        "de": "EU verabschiedet 19. Sanktionspaket",
+        "en": "EU adopts 19th sanctions package",
+        "fa": "تصویب بسته نوزدهم تحریم‌های اتحادیه اروپا"
+      },
+      "summary": {
+        "de": "Die Maßnahmen gegen Russland erfassen auch Energiegeschäfte und Banken in Drittstaaten.",
+        "en": "The measures against Russia cover energy transactions and banks in third countries.",
+        "fa": "اقدامات علیه روسیه معاملات انرژی و بانک‌های کشورهای ثالث را نیز در بر می‌گیرد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Rat der EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2025/10/23/19th-package-of-sanctions-against-russia-eu-targets-russian-energy-third-country-banks-and-crypto-providers/pdf/",
+          "publishedAt": "2025-10-23",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "mentions": [
+        "RU",
+        "UA",
+        "DE"
+      ]
+    },
+    {
+      "id": "DE-20251106-GAS-01",
+      "archive": 7,
+      "eventDate": "2025-11-06",
+      "publicationDate": "2025-11-06",
+      "verifiedDate": "2026-12-30",
+      "caseId": "GAS",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Gasspeicher",
+          "en": "Gas storage",
+          "fa": "ذخیره گاز"
+        }
+      ],
+      "title": {
+        "de": "Bundestag stimmt gegen Gasspeicherumlage",
+        "en": "MPs vote to scrap gas storage levy",
+        "fa": "رأی به حذف عوارض ذخیره گاز"
+      },
+      "summary": {
+        "de": "Die Abgeordneten billigten die Änderung des Energiewirtschaftsgesetzes. Die Umlage entfiel zum Jahreswechsel.",
+        "en": "MPs approved the energy law amendment. The levy ended at the turn of the year.",
+        "fa": "نمایندگان اصلاح قانون انرژی را تصویب کردند. عوارض با آغاز سال جدید حذف شد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw45-de-energiewirtschaftsgesetz-1116750",
+          "publishedAt": "2025-11-06",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be"
+    },
+    {
+      "id": "DE-20251205-SERVICE-01",
+      "archive": 6,
+      "eventDate": "2025-12-05",
+      "publicationDate": "2025-12-05",
+      "verifiedDate": "2026-12-30",
+      "caseId": "SERVICE",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wehrdienst",
+          "en": "Military service",
+          "fa": "خدمت نظامی"
+        }
+      ],
+      "title": {
+        "de": "Bundestag billigt neuen Wehrdienst",
+        "en": "Parliament approves military service reform",
+        "fa": "تصویب اصلاح خدمت نظامی"
+      },
+      "summary": {
+        "de": "Die Abgeordneten stimmten dem Gesetz zur Modernisierung des Wehrdienstes zu.",
+        "en": "MPs backed legislation revising how Germany recruits for military service.",
+        "fa": "نمایندگان به قانون اصلاح شیوه جذب نیرو برای خدمت نظامی رأی موافق دادند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw49-de-wehrdienst-1128220",
+          "publishedAt": "2025-12-05",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be"
+    },
+    {
+      "id": "DE-20260101-GAS-01",
+      "archive": 7,
+      "eventDate": "2026-01-01",
+      "publicationDate": "2025-12-29",
+      "verifiedDate": "2026-12-30",
+      "caseId": "GAS",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Gasspeicher",
+          "en": "Gas storage",
+          "fa": "ذخیره گاز"
+        }
+      ],
+      "title": {
+        "de": "Gasspeicherumlage entfällt",
+        "en": "Gas storage levy ends",
+        "fa": "حذف عوارض ذخیره گاز"
+      },
+      "summary": {
+        "de": "Nach dem Beschluss im November entfiel die Umlage. Die Weitergabe an Kunden wird überwacht.",
+        "en": "Following the November vote, the levy ended. Authorities monitor whether consumers receive the savings.",
+        "fa": "پس از رأی نوامبر عوارض حذف شد. انتقال کاهش هزینه به مصرف‌کنندگان تحت نظارت است."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/gesetzliche-neuregelungen-januar-2026-2399838",
+          "publishedAt": "2025-12-29",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20260101-MINWAGE-01",
+      "archive": 8,
+      "eventDate": "2026-01-01",
+      "publicationDate": "2025-12-29",
+      "verifiedDate": "2026-12-30",
+      "caseId": "MINWAGE",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Mindestlohn",
+          "en": "Minimum wage",
+          "fa": "حداقل دستمزد"
+        }
+      ],
+      "title": {
+        "de": "Mindestlohn erreicht 13,90 Euro",
+        "en": "Minimum wage reaches €13.90",
+        "fa": "حداقل دستمزد به ۱۳٫۹۰ یورو رسید"
+      },
+      "summary": {
+        "de": "Die bundesweite Lohnuntergrenze stieg von 12,82 auf 13,90 Euro brutto pro Stunde.",
+        "en": "The nationwide gross hourly floor rose from €12.82 to €13.90.",
+        "fa": "حداقل دستمزد ناخالص ساعتی در سراسر کشور از ۱۲٫۸۲ به ۱۳٫۹۰ یورو افزایش یافت."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/gesetzliche-neuregelungen-januar-2026-2399838",
+          "publishedAt": "2025-12-29",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20260101-TRANSIT-01",
+      "archive": 8,
+      "eventDate": "2026-01-01",
+      "publicationDate": "2025-12-29",
+      "verifiedDate": "2026-12-30",
+      "caseId": "TRANSIT",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Deutschlandticket kostet 63 Euro",
+          "en": "Deutschlandticket costs €63",
+          "fa": "قیمت بلیت سراسری به ۶۳ یورو رسید"
+        }
+      ],
+      "title": {
+        "de": "Deutschlandticket kostet 63 Euro",
+        "en": "Deutschlandticket costs €63",
+        "fa": "قیمت بلیت سراسری به ۶۳ یورو رسید"
+      },
+      "summary": {
+        "de": "Bund und Länder tragen bis 2030 jeweils jährlich 1,5 Milliarden Euro zur Finanzierung bei.",
+        "en": "Federal and state governments each contribute €1.5 billion annually through 2030.",
+        "fa": "دولت فدرال و ایالت‌ها هر یک تا سال ۲۰۳۰ سالانه ۱٫۵ میلیارد یورو تأمین می‌کنند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/gesetzliche-neuregelungen-januar-2026-2399838",
+          "publishedAt": "2025-12-29",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20260101-SERVICE-01",
+      "archive": 6,
+      "eventDate": "2026-01-01",
+      "publicationDate": "2025-12-29",
+      "verifiedDate": "2026-12-30",
+      "caseId": "SERVICE",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wehrdienst",
+          "en": "Military service",
+          "fa": "خدمت نظامی"
+        }
+      ],
+      "title": {
+        "de": "Fragebogen zum Wehrdienst",
+        "en": "Military service questionnaire introduced",
+        "fa": "اجرای پرسش‌نامه خدمت نظامی"
+      },
+      "summary": {
+        "de": "Für 18-jährige Männer ist die Antwort verpflichtend, für gleichaltrige Frauen freiwillig.",
+        "en": "Responding is compulsory for 18-year-old men and voluntary for women of the same age.",
+        "fa": "پاسخ برای مردان ۱۸ ساله اجباری و برای زنان هم‌سن داوطلبانه است."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/gesetzliche-neuregelungen-januar-2026-2399838",
+          "publishedAt": "2025-12-29",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20260227-GEAS-01",
+      "archive": 4,
+      "eventDate": "2026-02-27",
+      "publicationDate": "2026-02-27",
+      "verifiedDate": "2026-12-30",
+      "caseId": "GEAS",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Abstimmung zur EU-Asylreform",
+          "en": "Vote on EU asylum reform",
+          "fa": "رأی‌گیری درباره اصلاح پناهندگی اتحادیه اروپا"
+        }
+      ],
+      "title": {
+        "de": "Abstimmung zur EU-Asylreform",
+        "en": "Vote on EU asylum reform",
+        "fa": "رأی‌گیری درباره اصلاح پناهندگی اتحادیه اروپا"
+      },
+      "summary": {
+        "de": "309 Abgeordnete stimmten für die Anpassung des deutschen Rechts, 260 dagegen. Zwei enthielten sich.",
+        "en": "The bill aligning German law with EU asylum reform passed 309 to 260 with two abstentions.",
+        "fa": "لایحه تطبیق قوانین آلمان با اصلاحات پناهندگی اروپا با ۳۰۹ رأی موافق، ۲۶۰ مخالف و دو ممتنع تصویب شد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/parlament/plenum/abstimmung/abstimmung/?id=994",
+          "publishedAt": "2026-02-27",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be"
+    },
+    {
+      "id": "DE-20260423-RUSAN-01",
+      "archive": 5,
+      "eventDate": "2026-04-23",
+      "publicationDate": "2026-04-23",
+      "verifiedDate": "2026-12-30",
+      "caseId": "RUSAN",
+      "eventType": "decision",
+      "institution": "Rat der EU",
+      "country": "",
+      "topics": [
+        {
+          "de": "Sanktionen",
+          "en": "Sanctions",
+          "fa": "تحریم‌ها"
+        }
+      ],
+      "title": {
+        "de": "20. EU-Sanktionspaket gegen Russland",
+        "en": "EU adopts 20th Russia sanctions package",
+        "fa": "بسته بیستم تحریم‌های اروپا علیه روسیه"
+      },
+      "summary": {
+        "de": "Der Rat verschärfte wegen des Kriegs gegen die Ukraine die Maßnahmen zu Energieeinnahmen, Handel und Finanzdiensten.",
+        "en": "In response to the war against Ukraine, the Council tightened restrictions on energy revenue, trade and finance.",
+        "fa": "شورا در واکنش به جنگ علیه اوکراین محدودیت‌های درآمد انرژی، تجارت و خدمات مالی را تشدید کرد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Rat der EU",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/04/23/russia-s-war-of-aggression-against-ukraine-20th-round-of-stern-eu-sanctions-hits-energy-military-industrial-complex-trade-and-financial-services-including-crypto/pdf",
+          "publishedAt": "2026-04-23",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "mentions": [
+        "RU",
+        "UA",
+        "DE"
+      ]
+    },
+    {
+      "id": "DE-20260507-KFOR-01",
+      "archive": 6,
+      "eventDate": "2026-05-07",
+      "publicationDate": "2026-05-07",
+      "verifiedDate": "2026-12-30",
+      "caseId": "KFOR",
+      "eventType": "committee",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Kosovo",
+          "en": "Kosovo",
+          "fa": "کوزوو"
+        }
+      ],
+      "title": {
+        "de": "Beratung über Kosovo-Mandat",
+        "en": "Kosovo mandate goes to committee",
+        "fa": "بررسی مأموریت کوزوو در کمیسیون"
+      },
+      "summary": {
+        "de": "Der Bundestag überwies den Antrag zur Fortsetzung des KFOR-Einsatzes an die Ausschüsse.",
+        "en": "MPs referred the proposed extension of Germany’s KFOR deployment to committees.",
+        "fa": "نمایندگان پیشنهاد تمدید حضور آلمان در نیروهای حافظ صلح کوزوو را به کمیسیون‌ها ارجاع دادند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw19-de-bundeswehr-kfor-1167320",
+          "publishedAt": "2026-05-07",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be",
+      "mentions": [
+        "XK"
+      ]
+    },
+    {
+      "id": "DE-20260611-KFOR-01",
+      "archive": 6,
+      "eventDate": "2026-06-11",
+      "publicationDate": "2026-06-11",
+      "verifiedDate": "2026-12-30",
+      "caseId": "KFOR",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Kosovo",
+          "en": "Kosovo",
+          "fa": "کوزوو"
+        }
+      ],
+      "title": {
+        "de": "Kosovo-Einsatz verlängert",
+        "en": "Kosovo deployment extended",
+        "fa": "تمدید مأموریت کوزوو"
+      },
+      "summary": {
+        "de": "Der Bundestag verlängerte die Bundeswehrbeteiligung an der NATO-geführten KFOR um ein Jahr.",
+        "en": "Parliament extended German participation in NATO-led KFOR for one year.",
+        "fa": "پارلمان مشارکت آلمان در نیروهای کوزوو به رهبری ناتو را یک سال تمدید کرد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw19-de-bundeswehr-kfor-1167320",
+          "publishedAt": "2026-06-11",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be",
+      "mentions": [
+        "XK"
+      ]
+    },
+    {
+      "id": "DE-20260709-GRID-01",
+      "archive": 7,
+      "eventDate": "2026-07-09",
+      "publicationDate": "2026-07-09",
+      "verifiedDate": "2026-12-30",
+      "caseId": "GRID",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Gesetz zur Stromversorgung beschlossen",
+          "en": "MPs approve electricity supply bill",
+          "fa": "تصویب لایحه امنیت تأمین برق"
+        }
+      ],
+      "title": {
+        "de": "Gesetz zur Stromversorgung beschlossen",
+        "en": "MPs approve electricity supply bill",
+        "fa": "تصویب لایحه امنیت تأمین برق"
+      },
+      "summary": {
+        "de": "Der Bundestag stimmte der geänderten Vorlage für neue Stromkapazitäten zu.",
+        "en": "The Bundestag adopted the amended bill on new electricity capacity.",
+        "fa": "بوندستاگ لایحه اصلاح‌شده ایجاد ظرفیت جدید برق را پذیرفت."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw28-de-versorgungssicherheit-strom-1192538",
+          "publishedAt": "2026-07-09",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be"
+    },
+    {
+      "id": "DE-20260920-BERLIN26-01",
+      "archive": 9,
+      "eventDate": "2026-09-20",
+      "publicationDate": "2026-10-12",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BERLIN26",
+      "eventType": "election",
+      "institution": "Landeswahlausschuss Berlin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Berlin wählt das Abgeordnetenhaus",
+        "en": "Berlin votes for its state parliament",
+        "fa": "انتخابات پارلمان ایالتی برلین"
+      },
+      "summary": {
+        "de": "Die Wahl zum 20. Abgeordnetenhaus fand im September statt. Das endgültige Ergebnis folgte am 12. Oktober.",
+        "en": "Berlin held its 20th state parliamentary election. Final results followed on October 12.",
+        "fa": "انتخابات بیستمین پارلمان ایالتی برلین برگزار شد. نتیجه نهایی در ۱۲ اکتبر اعلام شد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Landeswahlausschuss Berlin",
+          "url": "https://www.berlin.de/wahlen/pressemitteilungen/2026/pressemitteilung.1723954.php",
+          "publishedAt": "2026-10-12",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be"
+    },
+    {
+      "id": "DE-20261012-BERLIN26-01",
+      "archive": 9,
+      "eventDate": "2026-10-12",
+      "publicationDate": "2026-10-12",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BERLIN26",
+      "eventType": "result",
+      "institution": "Landeswahlausschuss Berlin",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wahlen",
+          "en": "Elections",
+          "fa": "انتخابات"
+        }
+      ],
+      "title": {
+        "de": "Berliner Wahlergebnis steht fest",
+        "en": "Berlin election result certified",
+        "fa": "تأیید نتیجه انتخابات برلین"
+      },
+      "summary": {
+        "de": "Nach der Prüfung der vorläufigen Zahlen stellte der Landeswahlausschuss das endgültige Ergebnis fest.",
+        "en": "After a review of the preliminary figures, the state election committee certified the result.",
+        "fa": "کمیته انتخابات ایالت پس از بررسی ارقام اولیه نتیجه نهایی را تأیید کرد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Landeswahlausschuss Berlin",
+          "url": "https://www.berlin.de/wahlen/pressemitteilungen/2026/pressemitteilung.1723954.php",
+          "publishedAt": "2026-10-12",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be"
+    },
+    {
+      "id": "DE-20261127-BUDGET27-01",
+      "archive": 2,
+      "eventDate": "2026-11-27",
+      "publicationDate": "2026-11-27",
+      "verifiedDate": "2026-12-30",
+      "caseId": "BUDGET27",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Haushalt für 2027 verabschiedet",
+          "en": "Budget for 2027 approved",
+          "fa": "تصویب بودجه سال ۲۰۲۷"
+        }
+      ],
+      "title": {
+        "de": "Haushalt für 2027 verabschiedet",
+        "en": "Budget for 2027 approved",
+        "fa": "تصویب بودجه سال ۲۰۲۷"
+      },
+      "summary": {
+        "de": "Der Bundestag bewilligte Ausgaben von 555,94 Milliarden Euro für das kommende Jahr.",
+        "en": "MPs approved spending of €555.94 billion for the next year.",
+        "fa": "نمایندگان برای سال آینده ۵۵۵٫۹۴ میلیارد یورو هزینه تصویب کردند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-haushaltsgesetz-2027-zweite-lesung-1232354",
+          "publishedAt": "2026-11-27",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be"
+    },
+    {
+      "id": "DE-20261230-PANKOW-01",
+      "archive": 9,
+      "eventDate": "2026-12-30",
+      "publicationDate": "2026-12-30",
+      "verifiedDate": "2026-12-30",
+      "caseId": "PANKOW",
+      "eventType": "statement",
+      "institution": "Bezirksamt Pankow",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Pankow bittet um Verzicht auf Feuerwerk",
+          "en": "Pankow asks residents to skip fireworks",
+          "fa": "درخواست پانکو برای پرهیز از آتش‌بازی"
+        }
+      ],
+      "title": {
+        "de": "Pankow bittet um Verzicht auf Feuerwerk",
+        "en": "Pankow asks residents to skip fireworks",
+        "fa": "درخواست پانکو برای پرهیز از آتش‌بازی"
+      },
+      "summary": {
+        "de": "Das Bezirksamt ruft zu einem freiwilligen Verzicht auf privates Silvesterfeuerwerk auf. Der Aufruf ist kein Verbot.",
+        "en": "The Berlin district asked residents to forgo private New Year’s Eve fireworks voluntarily. The appeal introduces no ban.",
+        "fa": "شهرداری منطقه پانکوی برلین خواستار خودداری داوطلبانه از آتش‌بازی خصوصی شب سال نو شد. این درخواست ممنوعیت ایجاد نمی‌کند."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bezirksamt Pankow",
+          "url": "https://www.berlin.de/ba-pankow/aktuelles/pressemitteilungen/2026/pressemitteilung.1757083.php",
+          "publishedAt": "2026-12-30",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "↻"
+        }
+      ],
+      "state": "Berlin",
+      "city": "Berlin",
+      "stateCode": "be"
+    },
+    {
+      "id": "DE-20250213-CPI-01",
+      "archive": 3,
+      "eventDate": "2025-02-13",
+      "publicationDate": "2025-02-13",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2025-01",
+        "en": "Inflation · 2025-01",
+        "fa": "تورم · 2025-01"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,3 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.3% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۳ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/02/PD25_055_611.html",
+          "publishedAt": "2025-02-13",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2025-01",
+        "value": 2.3,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20250314-CPI-01",
+      "archive": 3,
+      "eventDate": "2025-03-14",
+      "publicationDate": "2025-03-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2025-02",
+        "en": "Inflation · 2025-02",
+        "fa": "تورم · 2025-02"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,3 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.3% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۳ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/03/PD25_093_611.html",
+          "publishedAt": "2025-03-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2025-02",
+        "value": 2.3,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20250411-CPI-01",
+      "archive": 3,
+      "eventDate": "2025-04-11",
+      "publicationDate": "2025-04-11",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2025-03",
+        "en": "Inflation · 2025-03",
+        "fa": "تورم · 2025-03"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,2 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.2% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۲ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/04/PD25_139_611.html",
+          "publishedAt": "2025-04-11",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2025-03",
+        "value": 2.2,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20250514-CPI-01",
+      "archive": 3,
+      "eventDate": "2025-05-14",
+      "publicationDate": "2025-05-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2025-04",
+        "en": "Inflation · 2025-04",
+        "fa": "تورم · 2025-04"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,1 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.1% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۱ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/05/PD25_168_611.html",
+          "publishedAt": "2025-05-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2025-04",
+        "value": 2.1,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20250613-CPI-01",
+      "archive": 3,
+      "eventDate": "2025-06-13",
+      "publicationDate": "2025-06-13",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2025-05",
+        "en": "Inflation · 2025-05",
+        "fa": "تورم · 2025-05"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,1 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.1% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۱ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/06/PD25_208_611.html",
+          "publishedAt": "2025-06-13",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2025-05",
+        "value": 2.1,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20250710-CPI-01",
+      "archive": 3,
+      "eventDate": "2025-07-10",
+      "publicationDate": "2025-07-10",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2025-06",
+        "en": "Inflation · 2025-06",
+        "fa": "تورم · 2025-06"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,0 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.0% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۰ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/07/PD25_250_611.html",
+          "publishedAt": "2025-07-10",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2025-06",
+        "value": 2,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20250813-CPI-01",
+      "archive": 3,
+      "eventDate": "2025-08-13",
+      "publicationDate": "2025-08-13",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2025-07",
+        "en": "Inflation · 2025-07",
+        "fa": "تورم · 2025-07"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,0 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.0% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۰ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/08/PD25_296_611.html",
+          "publishedAt": "2025-08-13",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2025-07",
+        "value": 2,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20250912-CPI-01",
+      "archive": 3,
+      "eventDate": "2025-09-12",
+      "publicationDate": "2025-09-12",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2025-08",
+        "en": "Inflation · 2025-08",
+        "fa": "تورم · 2025-08"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,2 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.2% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۲ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/09/PD25_333_611.html",
+          "publishedAt": "2025-09-12",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2025-08",
+        "value": 2.2,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20251014-CPI-01",
+      "archive": 3,
+      "eventDate": "2025-10-14",
+      "publicationDate": "2025-10-14",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2025-09",
+        "en": "Inflation · 2025-09",
+        "fa": "تورم · 2025-09"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,4 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.4% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۴ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/10/PD25_374_611.html",
+          "publishedAt": "2025-10-14",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2025-09",
+        "value": 2.4,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20251112-CPI-01",
+      "archive": 3,
+      "eventDate": "2025-11-12",
+      "publicationDate": "2025-11-12",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2025-10",
+        "en": "Inflation · 2025-10",
+        "fa": "تورم · 2025-10"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,3 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.3% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۳ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/11/PD25_402_611.html",
+          "publishedAt": "2025-11-12",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2025-10",
+        "value": 2.3,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20251212-CPI-01",
+      "archive": 3,
+      "eventDate": "2025-12-12",
+      "publicationDate": "2025-12-12",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2025-11",
+        "en": "Inflation · 2025-11",
+        "fa": "تورم · 2025-11"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,3 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.3% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۳ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/12/PD25_447_611.html",
+          "publishedAt": "2025-12-12",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2025-11",
+        "value": 2.3,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20260116-CPI-01",
+      "archive": 3,
+      "eventDate": "2026-01-16",
+      "publicationDate": "2026-01-16",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2025-12",
+        "en": "Inflation · 2025-12",
+        "fa": "تورم · 2025-12"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 1,8 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 1.8% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۱٫۸ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/01/PD26_019_611.html",
+          "publishedAt": "2026-01-16",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2025-12",
+        "value": 1.8,
+        "unit": "%",
+        "revision": "Korrektur / Correction / اصلاح"
+      }
+    },
+    {
+      "id": "DE-20260217-CPI-01",
+      "archive": 3,
+      "eventDate": "2026-02-17",
+      "publicationDate": "2026-02-17",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2026-01",
+        "en": "Inflation · 2026-01",
+        "fa": "تورم · 2026-01"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,1 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.1% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۱ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/02/PD26_051_611.html",
+          "publishedAt": "2026-02-17",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2026-01",
+        "value": 2.1,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20260311-CPI-01",
+      "archive": 3,
+      "eventDate": "2026-03-11",
+      "publicationDate": "2026-03-11",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2026-02",
+        "en": "Inflation · 2026-02",
+        "fa": "تورم · 2026-02"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 1,9 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 1.9% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۱٫۹ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_079_611.html",
+          "publishedAt": "2026-03-11",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2026-02",
+        "value": 1.9,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20260410-CPI-01",
+      "archive": 3,
+      "eventDate": "2026-04-10",
+      "publicationDate": "2026-04-10",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2026-03",
+        "en": "Inflation · 2026-03",
+        "fa": "تورم · 2026-03"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,7 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.7% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۷ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/04/PD26_127_611.html",
+          "publishedAt": "2026-04-10",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2026-03",
+        "value": 2.7,
+        "unit": "%",
+        "revision": "Korrektur / Correction / اصلاح"
+      }
+    },
+    {
+      "id": "DE-20260512-CPI-01",
+      "archive": 3,
+      "eventDate": "2026-05-12",
+      "publicationDate": "2026-05-12",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2026-04",
+        "en": "Inflation · 2026-04",
+        "fa": "تورم · 2026-04"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,9 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.9% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۹ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/05/PD26_161_611.html",
+          "publishedAt": "2026-05-12",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2026-04",
+        "value": 2.9,
+        "unit": "%",
+        "revision": "Korrektur / Correction / اصلاح"
+      }
+    },
+    {
+      "id": "DE-20260612-CPI-01",
+      "archive": 3,
+      "eventDate": "2026-06-12",
+      "publicationDate": "2026-06-12",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2026-05",
+        "en": "Inflation · 2026-05",
+        "fa": "تورم · 2026-05"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,6 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.6% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۶ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/06/PD26_199_611.html",
+          "publishedAt": "2026-06-12",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2026-05",
+        "value": 2.6,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20260710-CPI-01",
+      "archive": 3,
+      "eventDate": "2026-07-10",
+      "publicationDate": "2026-07-10",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2026-06",
+        "en": "Inflation · 2026-06",
+        "fa": "تورم · 2026-06"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,3 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.3% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۳ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/07/PD26_243_611.html",
+          "publishedAt": "2026-07-10",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2026-06",
+        "value": 2.3,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20260812-CPI-01",
+      "archive": 3,
+      "eventDate": "2026-08-12",
+      "publicationDate": "2026-08-12",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2026-07",
+        "en": "Inflation · 2026-07",
+        "fa": "تورم · 2026-07"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,8 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.8% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۸ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_283_611.html",
+          "publishedAt": "2026-08-12",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2026-07",
+        "value": 2.8,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20260910-CPI-01",
+      "archive": 3,
+      "eventDate": "2026-09-10",
+      "publicationDate": "2026-09-10",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2026-08",
+        "en": "Inflation · 2026-08",
+        "fa": "تورم · 2026-08"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,9 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.9% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۹ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/09/PD26_320_611.html",
+          "publishedAt": "2026-09-10",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2026-08",
+        "value": 2.9,
+        "unit": "%",
+        "revision": "Ergebnis / Result / نتیجه"
+      }
+    },
+    {
+      "id": "DE-20261013-CPI-01",
+      "archive": 3,
+      "eventDate": "2026-10-13",
+      "publicationDate": "2026-10-13",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2026-09",
+        "en": "Inflation · 2026-09",
+        "fa": "تورم · 2026-09"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 3,3 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 3.3% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۳٫۳ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/10/PD26_364_611.html",
+          "publishedAt": "2026-10-13",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2026-09",
+        "value": 3.3,
+        "unit": "%",
+        "revision": "Korrektur / Correction / اصلاح"
+      }
+    },
+    {
+      "id": "DE-20261111-CPI-01",
+      "archive": 3,
+      "eventDate": "2026-11-11",
+      "publicationDate": "2026-11-11",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CPI",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation",
+          "en": "Inflation",
+          "fa": "تورم"
+        }
+      ],
+      "title": {
+        "de": "Inflation · 2026-10",
+        "en": "Inflation · 2026-10",
+        "fa": "تورم · 2026-10"
+      },
+      "summary": {
+        "de": "Die Verbraucherpreise lagen 2,8 % über dem Vorjahresmonat.",
+        "en": "Consumer prices were 2.8% higher than in the same month a year earlier.",
+        "fa": "قیمت‌های مصرف‌کننده نسبت به ماه مشابه سال پیش ۲٫۸ درصد افزایش یافت."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/11/PD26_392_611.html",
+          "publishedAt": "2026-11-11",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "indicator": {
+        "period": "2026-10",
+        "value": 2.8,
+        "unit": "%",
+        "revision": "Korrektur / Correction / اصلاح"
+      }
     }
   ]
 }
