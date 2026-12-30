@@ -6,7 +6,7 @@
   "coverage": {
     "start": "2025-01-01",
     "mode": "selective",
-    "next": "2025-02-01"
+    "next": "2025-02-08"
   },
   "states": [
     "Schleswig-Holstein",
@@ -4327,6 +4327,194 @@
           "name": "Bundestag",
           "url": "https://www.bundestag.de/parlament/plenum/abstimmung/?id=947",
           "publishedAt": "2025-01-31",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261229-ZOLL26-10",
+      "archive": 10,
+      "eventDate": "2026-12-29",
+      "publicationDate": "2026-12-29",
+      "verifiedDate": "2026-12-30",
+      "caseId": "ZOLL26",
+      "eventType": "enactment",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Finanzkriminalität und Zollverwaltung",
+          "en": "Financial crime and customs administration",
+          "fa": "جرایم مالی و اداره گمرک"
+        }
+      ],
+      "title": {
+        "de": "Gesetz zur Stärkung der Zollverwaltung verkündet",
+        "en": "Law strengthening customs administration promulgated",
+        "fa": "قانون تقویت اداره گمرک ابلاغ شد"
+      },
+      "summary": {
+        "de": "Das Gesetz zur Stärkung der Zollverwaltung und zur Bekämpfung der Finanzkriminalität wurde am 29. Dezember 2026 im Bundesgesetzblatt verkündet.",
+        "en": "The law strengthening customs administration and combating financial crime was promulgated in the Federal Law Gazette on 29 December 2026.",
+        "fa": "قانون تقویت اداره گمرک و مقابله با جرایم مالی در ۲۹ دسامبر ۲۰۲۶ در روزنامه رسمی فدرال منتشر شد."
+      },
+      "details": {
+        "de": "Die Verkündung datiert auf den 21. Dezember 2026; einzelne Vorschriften treten am 30. Dezember 2026, weitere am 1. Januar 2027 und am 1. Januar 2028 in Kraft. Damit werden Verkündung und gestaffelte Umsetzung getrennt ausgewiesen.",
+        "en": "The promulgation is dated 21 December 2026; some provisions enter into force on 30 December 2026, others on 1 January 2027 and 1 January 2028. Promulgation and phased implementation are shown separately.",
+        "fa": "تاریخ ابلاغ ۲۱ دسامبر ۲۰۲۶ است؛ برخی مقررات در ۳۰ دسامبر ۲۰۲۶ و برخی دیگر در ۱ ژانویه ۲۰۲۷ و ۱ ژانویه ۲۰۲۸ لازم‌الاجرا می‌شوند. ابلاغ و اجرای مرحله‌ای جداگانه ثبت شده‌اند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Deutscher Bundestag · DIP",
+          "url": "https://dip.bundestag.de/vorgang/gesetz-f%C3%BCr-mehr-gerechtigkeit-durch-die-st%C3%A4rkung-der-zollverwaltung-und/338348",
+          "publishedAt": "2026-12-29",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261228-EUMAM26-6",
+      "archive": 6,
+      "eventDate": "2026-12-28",
+      "publicationDate": "2026-12-28",
+      "verifiedDate": "2026-12-30",
+      "caseId": "EUMAM26",
+      "eventType": "implementation",
+      "institution": "Bundeswehr",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Ausbildung ukrainischer Streitkräfte",
+          "en": "Training of Ukrainian armed forces",
+          "fa": "آموزش نیروهای مسلح اوکراین"
+        }
+      ],
+      "title": {
+        "de": "Bundeswehr bilanziert deutsche EUMAM-Ausbildung",
+        "en": "Bundeswehr reviews German EUMAM training",
+        "fa": "ارتش آلمان آموزش EUMAM را ارزیابی کرد"
+      },
+      "summary": {
+        "de": "Das deutsche Ausbildungskommando zog am 28. Dezember 2026 in Strausberg eine Bilanz der EU-Ausbildungsmission EUMAM UA.",
+        "en": "On 28 December 2026 in Strausberg, the German training command reviewed the EU training mission EUMAM UA.",
+        "fa": "فرماندهی آموزش آلمان در ۲۸ دسامبر ۲۰۲۶ در اشتراوسبرگ عملکرد مأموریت آموزشی اتحادیه اروپا EUMAM UA را ارزیابی کرد."
+      },
+      "details": {
+        "de": "Der Bericht beschreibt die seit vier Jahren laufende Ausbildung ukrainischer Truppen und ordnet sie als Beitrag zur Einsatzbereitschaft der Bundeswehr ein. Er dokumentiert eine Bilanz, keine neue parlamentarische Mandatsentscheidung.",
+        "en": "The report describes four years of training Ukrainian troops and frames it as contributing to Bundeswehr readiness. It documents an assessment, not a new parliamentary mandate decision.",
+        "fa": "این گزارش آموزش نیروهای اوکراینی طی چهار سال را توضیح می‌دهد و آن را عاملی برای آمادگی عملیاتی ارتش آلمان می‌داند؛ گزارش تصمیم جدید پارلمان درباره مأموریت نیست."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundeswehr",
+          "url": "https://www.bundeswehr.de/portal/poc/bwde?de.conet.contentintegrator.portlet.current.id=01DB170000000001%7C7FBB4D538INFO&uri=ci%3Abw.bwde.einsaetze",
+          "publishedAt": "2026-12-28",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20250202-AIACT-10",
+      "archive": 10,
+      "eventDate": "2025-02-02",
+      "publicationDate": "2025-02-03",
+      "verifiedDate": "2026-12-30",
+      "caseId": "AIACT25",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Künstliche Intelligenz und Grundrechte",
+          "en": "Artificial intelligence and fundamental rights",
+          "fa": "هوش مصنوعی و حقوق بنیادین"
+        }
+      ],
+      "title": {
+        "de": "Verbotene KI-Anwendungen werden untersagt",
+        "en": "Prohibited AI applications become banned",
+        "fa": "کاربردهای ممنوع هوش مصنوعی ممنوع شدند"
+      },
+      "summary": {
+        "de": "Das Verbot bestimmter besonders schädlicher KI-Anwendungen nach der EU-KI-Verordnung gilt seit dem 2. Februar 2025.",
+        "en": "Under the EU AI Act, the prohibition of certain particularly harmful AI practices has applied since 2 February 2025.",
+        "fa": "بر اساس مقررات هوش مصنوعی اتحادیه اروپا، ممنوعیت برخی کاربردهای به‌ویژه زیان‌بار از ۲ فوریه ۲۰۲۵ اجرا شد."
+      },
+      "details": {
+        "de": "Die Bundesregierung nennt unter anderem gezielte Verhaltensbeeinflussung, bestimmte Emotionserkennung am Arbeitsplatz, ungezielte Gesichtsbilderauswertung und Social Scoring. Der Datensatz dokumentiert den Beginn der Anwendung, nicht eine neue deutsche Abstimmung.",
+        "en": "The federal government lists, among other things, targeted behavioural manipulation, certain workplace emotion recognition, untargeted facial-image scraping and social scoring. This record documents the start of application, not a new German vote.",
+        "fa": "دولت فدرال از جمله اثرگذاری هدفمند بر رفتار، برخی تشخیص‌های احساسات در محیط کار، تحلیل بی‌هدف تصاویر چهره و امتیازدهی اجتماعی را نام می‌برد. این رکورد آغاز اجرا را ثبت می‌کند، نه رأی‌گیری جدید آلمان را."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-februar-2025-2331500",
+          "publishedAt": "2025-02-03",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20250201-SOLAR25-7",
+      "archive": 7,
+      "eventDate": "2025-02-01",
+      "publicationDate": "2025-02-03",
+      "verifiedDate": "2026-12-30",
+      "caseId": "SOLAR25",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Photovoltaik und Einspeisevergütung",
+          "en": "Solar power and feed-in tariffs",
+          "fa": "انرژی خورشیدی و تعرفه خرید تضمینی"
+        }
+      ],
+      "title": {
+        "de": "Einspeisevergütung für neue Solaranlagen sinkt",
+        "en": "Feed-in tariff for new solar installations decreases",
+        "fa": "تعرفه خرید تضمینی نیروگاه‌های خورشیدی جدید کاهش یافت"
+      },
+      "summary": {
+        "de": "Zum 1. Februar 2025 sank die Einspeisevergütung für neu in Betrieb genommene Solaranlagen um ein Prozent.",
+        "en": "On 1 February 2025, the feed-in tariff for newly commissioned solar installations fell by one percent.",
+        "fa": "از ۱ فوریه ۲۰۲۵ تعرفه خرید تضمینی برای نیروگاه‌های خورشیدی تازه راه‌اندازی‌شده یک درصد کاهش یافت."
+      },
+      "details": {
+        "de": "Die Bundesregierung nennt für kleine Anlagen bis 10 kW bei Teileinspeisung 7,94 Cent je kWh und bei Volleinspeisung 12,60 Cent je kWh. Die Änderung folgt dem halbjährlichen Degressionsmechanismus des EEG 2023.",
+        "en": "For small installations up to 10 kW, the federal government gives 7.94 cents per kWh for partial feed-in and 12.60 cents per kWh for full feed-in. The change follows the six-month degression mechanism of the 2023 Renewable Energy Sources Act.",
+        "fa": "دولت فدرال برای نیروگاه‌های کوچک تا ۱۰ کیلووات، ۷٫۹۴ سنت به‌ازای هر کیلووات‌ساعت برای تزریق جزئی و ۱۲٫۶۰ سنت برای تزریق کامل اعلام کرد. این تغییر بر اساس سازوکار کاهش شش‌ماهه قانون EEG 2023 است."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-februar-2025-2331500",
+          "publishedAt": "2025-02-03",
           "accessedAt": "2026-12-30",
           "type": "primary",
           "linkStatus": "HTTP 200"
