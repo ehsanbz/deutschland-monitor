@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Berlin",
-  "asOf": null,
+  "asOf": "2026-12-30",
   "reviewedAt": "2026-12-30",
   "coverage": {
     "start": "2025-01-01",
     "mode": "selective",
-    "next": "2025-01-01"
+    "next": "2025-02-01"
   },
   "states": [
     "Schleswig-Holstein",
@@ -3946,6 +3946,392 @@
         "unit": "%",
         "revision": "Korrektur / Correction / اصلاح"
       }
+    },
+    {
+      "id": "DE-20261229-EMOB26-1",
+      "archive": 1,
+      "eventDate": "2026-12-29",
+      "publicationDate": "2026-12-29",
+      "verifiedDate": "2026-12-30",
+      "caseId": "EMOB26",
+      "eventType": "enactment",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Elektromobilitätsgesetz ausgeweitet",
+          "en": "Electromobility law expanded",
+          "fa": "گسترش قانون حمل‌ونقل برقی"
+        }
+      ],
+      "title": {
+        "de": "Vorteile für E-Autos werden ausgeweitet",
+        "en": "Benefits for electric cars expanded",
+        "fa": "مزایای خودروهای برقی گسترش یافت"
+      },
+      "summary": {
+        "de": "Die Novelle trat am 29. Dezember 2026 in Kraft.",
+        "en": "The amendment entered into force on 29 December 2026.",
+        "fa": "اصلاحیه در ۲۹ دسامبر ۲۰۲۶ لازم‌الاجرا شد."
+      },
+      "details": {
+        "de": "Das Kabinett beschloss sie am 29. Juli; Bundestag und Bundesrat stimmten am 5. November bzw. 18. Dezember zu. Der Anwendungsbereich wurde auf Busse und schwere Nutzfahrzeuge erweitert.",
+        "en": "The cabinet adopted it on 29 July; the Bundestag and Bundesrat approved it on 5 November and 18 December. The scope was expanded to buses and heavy vehicles.",
+        "fa": "کابینه آن را ۲۹ ژوئیه تصویب کرد؛ بوندستاگ و بوندس‌رات ۵ نوامبر و ۱۸ دسامبر موافقت کردند و دامنه به اتوبوس‌ها و خودروهای سنگین گسترش یافت."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/suche/elektromobilitaetsgesetz-2448642",
+          "publishedAt": "2026-12-29",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261228-ENERGYFACT-2",
+      "archive": 2,
+      "eventDate": "2026-12-28",
+      "publicationDate": "2026-12-28",
+      "verifiedDate": "2026-12-30",
+      "caseId": "ENERGYFACT",
+      "eventType": "inquiry",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Energiepolitik und Faktenbasis",
+          "en": "Energy policy and evidence base",
+          "fa": "سیاست انرژی و مبنای داده‌ها"
+        }
+      ],
+      "title": {
+        "de": "Grüne fragen nach Mehrkosten der EEG-Novelle",
+        "en": "Greens ask about extra costs of EEG amendment",
+        "fa": "پرسش سبزها درباره هزینه اصلاحیه قانون EEG"
+      },
+      "summary": {
+        "de": "Die Grünen-Fraktion stellte eine Kleine Anfrage zu möglichen Mehrkosten der EEG-Novelle 2027.",
+        "en": "The Greens submitted a minor inquiry on possible extra costs of the 2027 EEG amendment.",
+        "fa": "فراکسیون سبزها درباره هزینه احتمالی بیشتر اصلاحیه EEG سال ۲۰۲۷ پرسش کرد."
+      },
+      "details": {
+        "de": "Die Veröffentlichung dokumentiert eine Anfrage, keine Entscheidung und keine festgestellten Mehrkosten.",
+        "en": "The publication documents an inquiry, not a decision or established extra costs.",
+        "fa": "این انتشار فقط یک پرسش را مستند می‌کند، نه تصمیم یا هزینه اثبات‌شده را."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1247364",
+          "publishedAt": "2026-12-28",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261223-CASH26-3",
+      "archive": 3,
+      "eventDate": "2026-12-23",
+      "publicationDate": "2026-12-23",
+      "verifiedDate": "2026-12-30",
+      "caseId": "CASH26",
+      "eventType": "statistics",
+      "institution": "Deutsche Bundesbank",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Bargeld bei Behördenleistungen",
+          "en": "Cash payments for public services",
+          "fa": "پرداخت نقدی برای خدمات اداری"
+        }
+      ],
+      "title": {
+        "de": "945 Kommunen berichten über Bargeldakzeptanz",
+        "en": "945 municipalities report on cash acceptance",
+        "fa": "گزارش ۹۴۵ شهرداری درباره پذیرش پول نقد"
+      },
+      "summary": {
+        "de": "Eine Umfrage unter 945 Kommunen ist nicht repräsentativ. Rund 13 % melden Einschränkungen oder keinen Bargeldzugang; 42 % erwarten künftige Einschränkungen.",
+        "en": "A survey of 945 municipalities is not representative. Around 13% report restricted or no cash payment; 42% expect future restrictions.",
+        "fa": "نظرسنجی از ۹۴۵ شهرداری نماینده کل کشور نیست؛ حدود ۱۳ درصد محدودیت یا نبود پرداخت نقدی و ۴۲ درصد انتظار محدودیت آینده را گزارش کردند."
+      },
+      "details": {
+        "de": "56 % schätzen, dass mehr als 30 % der Bürger gebührenpflichtige Behördenleistungen persönlich bar bezahlen.",
+        "en": "56% estimate that more than 30% of residents pay fee-based public services in person with cash.",
+        "fa": "۵۶ درصد برآورد کردند بیش از ۳۰ درصد شهروندان هزینه خدمات اداری را حضوری و نقدی می‌پردازند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Deutsche Bundesbank",
+          "url": "https://www.bundesbank.de/de/aufgaben/themen/monatsbericht-945-kommunen-nehmen-an-umfrage-zu-bezahlungsmoeglichkeiten-bei-behoerden-teil-1020022",
+          "publishedAt": "2026-12-23",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261223-RUSSIA26-5",
+      "archive": 5,
+      "eventDate": "2026-12-23",
+      "publicationDate": "2026-12-23",
+      "verifiedDate": "2026-12-30",
+      "caseId": "RUSSIA26",
+      "eventType": "decision",
+      "institution": "Rat der Europäischen Union",
+      "country": "BE",
+      "topics": [
+        {
+          "de": "EU-Sanktionsregime gegen Russland",
+          "en": "EU sanctions regime against Russia",
+          "fa": "رژیم تحریم‌های اتحادیه اروپا علیه روسیه"
+        }
+      ],
+      "title": {
+        "de": "Acht Staaten schließen sich Russland-Sanktionen an",
+        "en": "Eight states align with Russia sanctions",
+        "fa": "همسویی هشت کشور با تحریم‌های روسیه"
+      },
+      "summary": {
+        "de": "Die EU begrüßte die Zusicherung von acht Staaten, sich dem Sanktionsbeschluss anzuschließen.",
+        "en": "The EU welcomed commitments by eight states to align with the sanctions decision.",
+        "fa": "اتحادیه اروپا از تعهد هشت کشور برای همسویی با تصمیم تحریمی استقبال کرد."
+      },
+      "details": {
+        "de": "Der Ratsbeschluss 2026/2774 wurde am 14. Dezember angenommen; die Erklärung vom 23. Dezember beschreibt die Angleichung, nicht eine deutsche Umsetzung.",
+        "en": "Council Decision 2026/2774 was adopted on 14 December; the statement describes alignment, not German implementation.",
+        "fa": "تصمیم ۲۰۲۶/۲۷۷۴ در ۱۴ دسامبر تصویب شد؛ بیانیه همسویی را توضیح می‌دهد، نه اجرای آلمان را."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Rat der Europäischen Union",
+          "url": "https://www.consilium.europa.eu/de/press/press-releases/2026/12/23/statement-by-the-high-representative-on-behalf-of-the-eu-on-the-alignment-of-certain-countries-concerning-restrictive-measures-in-view-of-russias-destabilising-activities/",
+          "publishedAt": "2026-12-23",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ],
+      "mentions": [
+        "AL",
+        "BA",
+        "IS",
+        "ME",
+        "MK",
+        "NO",
+        "MD",
+        "UA"
+      ]
+    },
+    {
+      "id": "DE-20261223-AGNES26-7",
+      "archive": 7,
+      "eventDate": "2026-12-23",
+      "publicationDate": "2026-12-23",
+      "verifiedDate": "2026-12-30",
+      "caseId": "AGNES26",
+      "eventType": "decision",
+      "institution": "Bundesnetzagentur",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Stromnetzentgelte",
+          "en": "Electricity network charges",
+          "fa": "هزینه‌های شبکه برق"
+        }
+      ],
+      "title": {
+        "de": "Bundesnetzagentur legt AgNes fest",
+        "en": "Federal Network Agency sets AgNes",
+        "fa": "آژانس شبکه فدرال نظام AgNes را تعیین کرد"
+      },
+      "summary": {
+        "de": "Die Bundesnetzagentur erließ die Allgemeine Netzentgeltsystematik Strom. Sie ersetzt ab 2029 die bisherigen Vorgaben.",
+        "en": "The agency adopted the general electricity network-charge system. From 2029 it replaces the current framework.",
+        "fa": "آژانس نظام عمومی هزینه‌های شبکه برق را تصویب کرد؛ این نظام از ۲۰۲۹ چارچوب فعلی را جایگزین می‌کند."
+      },
+      "details": {
+        "de": "Die Festlegung gilt ab 1. Januar 2029; die technische Umsetzungsphase beginnt.",
+        "en": "The determination takes effect on 1 January 2029; technical implementation begins.",
+        "fa": "این تصمیم از ۱ ژانویه ۲۰۲۹ اجرا می‌شود و مرحله اجرای فنی آغاز شده است."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesnetzagentur",
+          "url": "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html",
+          "publishedAt": "2026-12-23",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261229-KUG26-8",
+      "archive": 8,
+      "eventDate": "2026-12-29",
+      "publicationDate": "2026-12-29",
+      "verifiedDate": "2026-12-30",
+      "caseId": "KUG26",
+      "eventType": "implementation",
+      "institution": "Bundesagentur für Arbeit",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Kurzarbeitergeld",
+          "en": "Short-time work benefit",
+          "fa": "کمک‌هزینه کار کوتاه‌مدت"
+        }
+      ],
+      "title": {
+        "de": "Neue Fachanweisung zum Kurzarbeitergeld",
+        "en": "New short-time-work instruction",
+        "fa": "دستورالعمل جدید کمک‌هزینه کار کوتاه‌مدت"
+      },
+      "summary": {
+        "de": "Die Bundesagentur veröffentlichte eine neue Fachanweisung. Sie gilt ab 1. Januar 2027.",
+        "en": "The agency published a new instruction. It applies from 1 January 2027.",
+        "fa": "آژانس فدرال کار دستورالعمل جدیدی منتشر کرد که از ۱ ژانویه ۲۰۲۷ اجرا می‌شود."
+      },
+      "details": {
+        "de": "Sie betrifft insbesondere §§ 95 bis 99 sowie §§ 320 und 323 SGB III.",
+        "en": "It covers in particular sections 95–99 and 320 and 323 of SGB III.",
+        "fa": "این دستورالعمل به‌ویژه مواد ۹۵ تا ۹۹ و ۳۲۰ و ۳۲۳ را پوشش می‌دهد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesagentur für Arbeit",
+          "url": "https://www.arbeitsagentur.de/datei/weisung-202612023_ba061003.pdf",
+          "publishedAt": "2026-12-29",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20250130-FINMARKET-10",
+      "archive": 10,
+      "eventDate": "2025-01-30",
+      "publicationDate": "2025-01-30",
+      "verifiedDate": "2026-12-30",
+      "caseId": "FINMARKET25",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Finanzmarkt- und Steuerrecht",
+          "en": "Financial-market and tax law",
+          "fa": "حقوق بازار مالی و مالیاتی"
+        }
+      ],
+      "title": {
+        "de": "Bundestag billigt dringliche Finanzmarktänderungen",
+        "en": "Bundestag approves urgent financial-market changes",
+        "fa": "بوندستاگ تغییرات فوری بازار مالی را تصویب کرد"
+      },
+      "summary": {
+        "de": "Der Bundestag nahm den Gesetzentwurf mit breiter Mehrheit an.",
+        "en": "The Bundestag approved the bill by a broad majority.",
+        "fa": "بوندستاگ پیش‌نویس قانون را با اکثریت گسترده تصویب کرد."
+      },
+      "details": {
+        "de": "Der Entwurf setzte unter anderem Teile von EU-Rechtsakten zu Echtzeitüberweisungen und Bankenregulierung um. Ein Inkrafttreten wird hier nicht behauptet.",
+        "en": "The bill implemented parts of EU rules on instant payments and banking regulation. Entry into force is not claimed here.",
+        "fa": "این طرح بخش‌هایی از مقررات اتحادیه درباره پرداخت فوری و مقررات بانکی را اجرا کرد؛ درباره لازم‌الاجرا شدن ادعایی نمی‌شود."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/dokumente/textarchiv/2025/kw05-de-finanzmarkt-1042030",
+          "publishedAt": "2025-01-30",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20250131-GEWALTSCHUTZ-8",
+      "archive": 8,
+      "eventDate": "2025-01-31",
+      "publicationDate": "2025-01-31",
+      "verifiedDate": "2026-12-30",
+      "caseId": "GEWALTSCHUTZ25",
+      "eventType": "vote",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Gewaltschutz",
+          "en": "Protection from gender-based and domestic violence",
+          "fa": "حمایت در برابر خشونت جنسیتی و خانگی"
+        }
+      ],
+      "title": {
+        "de": "Bundestag beschließt Gewalthilfegesetz",
+        "en": "Bundestag adopts violence-protection support law",
+        "fa": "بوندستاگ قانون حمایت از قربانیان خشونت را تصویب کرد"
+      },
+      "summary": {
+        "de": "Der Bundestag verabschiedete das Gesetz mit 390 Ja-Stimmen, keiner Gegenstimme und 70 Enthaltungen.",
+        "en": "The Bundestag passed the law with 390 votes in favour, none against and 70 abstentions.",
+        "fa": "بوندستاگ قانون را با ۳۹۰ رأی موافق، بدون رأی مخالف و ۷۰ رأی ممتنع تصویب کرد."
+      },
+      "details": {
+        "de": "Die Abstimmung fand am 31. Januar statt. Ein späteres Inkrafttreten wird hier nicht behauptet.",
+        "en": "The vote took place on 31 January. Later entry into force is not claimed here.",
+        "fa": "رأی‌گیری ۳۱ ژانویه انجام شد؛ درباره لازم‌الاجرا شدن بعدی ادعایی نمی‌شود."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundestag",
+          "url": "https://www.bundestag.de/parlament/plenum/abstimmung/?id=947",
+          "publishedAt": "2025-01-31",
+          "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
     }
   ]
 }
