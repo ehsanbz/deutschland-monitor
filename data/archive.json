@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-30",
-  "reviewedAt": "2026-12-30",
+  "asOf": "2026-12-31",
+  "reviewedAt": "2026-12-31",
   "coverage": {
     "start": "2025-01-01",
     "mode": "selective",
-    "next": "2025-02-08"
+    "next": "2025-02-15"
   },
   "states": [
     "Schleswig-Holstein",
@@ -4516,6 +4516,246 @@
           "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-februar-2025-2331500",
           "publishedAt": "2025-02-03",
           "accessedAt": "2026-12-30",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261230-EUDR26-5",
+      "archive": 5,
+      "eventDate": "2026-12-30",
+      "publicationDate": "2026-12-30",
+      "verifiedDate": "2026-12-31",
+      "caseId": "EUDR26",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Entwaldungsfreie Lieferketten",
+          "en": "Deforestation-free supply chains",
+          "fa": "زنجیره‌های تأمین بدون جنگل‌زدایی"
+        }
+      ],
+      "title": {
+        "de": "EU-Entwaldungsverordnung wird in Deutschland angewendet",
+        "en": "EU Deforestation Regulation applies in Germany",
+        "fa": "اجرای مقررات اتحادیه اروپا درباره کالاهای بدون جنگل‌زدایی در آلمان"
+      },
+      "summary": {
+        "de": "Seit dem 30. Dezember 2026 ist die EU-Entwaldungsverordnung für große und mittlere Unternehmen anzuwenden; für Klein- und Kleinstunternehmen gilt eine längere Frist.",
+        "en": "Since 30 December 2026, the EU Deforestation Regulation applies to large and medium-sized companies; micro and small companies have a longer deadline.",
+        "fa": "از ۳۰ دسامبر ۲۰۲۶ مقررات اتحادیه اروپا درباره کالاهای بدون جنگل‌زدایی برای شرکت‌های بزرگ و متوسط اجرا می‌شود؛ شرکت‌های کوچک و خرد مهلت طولانی‌تری دارند."
+      },
+      "details": {
+        "de": "Die Verordnung erfasst unter anderem Holz, Kakao, Kaffee, Kautschuk, Ölpalme, Soja und Rinder. In Deutschland ist die Bundesanstalt für Landwirtschaft und Ernährung für Umsetzung und Durchführung zuständig. Die Einordnung trennt EU-Anwendung und nationale Durchführung.",
+        "en": "The regulation covers, among other commodities, wood, cocoa, coffee, rubber, oil palm, soy and cattle. In Germany, the Federal Office for Agriculture and Food is responsible for implementation and enforcement. The record distinguishes EU application from national enforcement.",
+        "fa": "این مقررات از جمله چوب، کاکائو، قهوه، کائوچو، نخل روغنی، سویا و گاو را دربرمی‌گیرد. در آلمان مسئولیت اجرا و نظارت با اداره فدرال کشاورزی و تغذیه است. اجرای اتحادیه اروپا و اجرای ملی جدا ثبت شده‌اند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/eu-entwaldungsverordnung-2449430",
+          "name2": "Bundesregierung",
+          "publishedAt": "2026-12-30",
+          "accessedAt": "2026-12-31",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20261231-ENERGYEFF26-7",
+      "archive": 7,
+      "eventDate": "2026-12-31",
+      "publicationDate": "2026-12-31",
+      "verifiedDate": "2026-12-31",
+      "caseId": "ENERGYEFF26",
+      "eventType": "enactment",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Energieeffizienz und Bürokratieabbau",
+          "en": "Energy efficiency and deregulation",
+          "fa": "بهره‌وری انرژی و کاهش بوروکراسی"
+        }
+      ],
+      "title": {
+        "de": "Energieeffizienz-Umsetzungsgesetz tritt in Kraft",
+        "en": "Energy-efficiency implementation law enters into force",
+        "fa": "قانون اجرای بهره‌وری انرژی لازم‌الاجرا شد"
+      },
+      "summary": {
+        "de": "Das Gesetz zur Beschleunigung der Umsetzung der Energieeffizienzrichtlinie trat am 31. Dezember 2026 in Kraft.",
+        "en": "The law accelerating implementation of the Energy Efficiency Directive entered into force on 31 December 2026.",
+        "fa": "قانون تسریع اجرای دستورالعمل بهره‌وری انرژی در ۳۱ دسامبر ۲۰۲۶ لازم‌الاجرا شد."
+      },
+      "details": {
+        "de": "Der Bundestag beschloss das Gesetz am 10. Dezember, der Bundesrat stimmte am 18. Dezember abschließend zu. Es passt über die EU-Vorgaben hinausgehende Pflichten an; für Rechenzentren gilt die vollständige bilanzielle Nutzung erneuerbarer Energien nun ab 2030 statt ab 2027.",
+        "en": "The Bundestag adopted the law on 10 December and the Bundesrat gave final approval on 18 December. It adjusts obligations exceeding EU requirements; data centres must now achieve fully renewable energy accounting from 2030 rather than 2027.",
+        "fa": "بوندستاگ قانون را ۱۰ دسامبر تصویب کرد و بوندس‌رات ۱۸ دسامبر موافقت نهایی داد. برخی تعهدات فراتر از الزامات اتحادیه تعدیل می‌شوند؛ مراکز داده اکنون از ۲۰۳۰، نه ۲۰۲۷، باید در تراز انرژی کاملاً تجدیدپذیر باشند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/newsletter-verbraucherschutz/energieeffizienz-weniger-buerokratie-2444838",
+          "name2": "Bundesregierung",
+          "publishedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20270101-MINWAGE27-8",
+      "archive": 8,
+      "eventDate": "2027-01-01",
+      "publicationDate": "2026-12-31",
+      "verifiedDate": "2026-12-31",
+      "caseId": "MINWAGE27",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Mindestlohn und Minijob",
+          "en": "Minimum wage and mini-jobs",
+          "fa": "حداقل دستمزد و مینی‌جاب"
+        }
+      ],
+      "title": {
+        "de": "Mindestlohn steigt 2027 auf 14,60 Euro",
+        "en": "Minimum wage rises to €14.60 in 2027",
+        "fa": "حداقل دستمزد در ۲۰۲۷ به ۱۴٫۶۰ یورو افزایش یافت"
+      },
+      "summary": {
+        "de": "Zum 1. Januar 2027 steigt der gesetzliche Mindestlohn von 13,90 auf 14,60 Euro brutto je Stunde.",
+        "en": "On 1 January 2027, the statutory minimum wage rises from €13.90 to €14.60 gross per hour.",
+        "fa": "از ۱ ژانویه ۲۰۲۷ حداقل دستمزد قانونی از ۱۳٫۹۰ به ۱۴٫۶۰ یورو ناخالص در ساعت افزایش یافت."
+      },
+      "details": {
+        "de": "Die monatliche Verdienstgrenze für Minijobs steigt im Jahresdurchschnitt auf 633 Euro; die Regelung wird als bevorstehende Änderung am 31. Dezember veröffentlicht und zum 1. Januar umgesetzt.",
+        "en": "The average monthly earnings threshold for mini-jobs rises to €633; the change was published on 31 December and is implemented on 1 January.",
+        "fa": "حد درآمد ماهانه مینی‌جاب به‌طور میانگین به ۶۳۳ یورو افزایش می‌یابد؛ تغییر در ۳۱ دسامبر منتشر و از ۱ ژانویه اجرا شد."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604",
+          "name2": "Bundesregierung",
+          "publishedAt": "2026-12-31",
+          "accessedAt": "2026-12-31",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20250214-EMPLOYMENT25-3",
+      "archive": 3,
+      "eventDate": "2025-02-14",
+      "publicationDate": "2025-02-14",
+      "verifiedDate": "2026-12-31",
+      "caseId": "EMPLOYMENT25",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Erwerbstätigkeit und Revision",
+          "en": "Employment and revision",
+          "fa": "اشتغال و بازنگری آماری"
+        }
+      ],
+      "title": {
+        "de": "Erwerbstätigkeit stagniert im vierten Quartal 2024",
+        "en": "Employment stagnates in the fourth quarter of 2024",
+        "fa": "اشتغال در سه‌ماهه چهارم ۲۰۲۴ ثابت ماند"
+      },
+      "summary": {
+        "de": "Die Erwerbstätigkeit im Inland stagnierte im vierten Quartal 2024 gegenüber dem Vorquartal; gegenüber dem Vorjahresquartal lag sie um 0,2 % höher.",
+        "en": "Domestic employment stagnated in the fourth quarter of 2024 compared with the previous quarter; it was 0.2% higher than a year earlier.",
+        "fa": "اشتغال داخلی در سه‌ماهه چهارم ۲۰۲۴ نسبت به سه‌ماهه پیش ثابت ماند و نسبت به سال قبل ۰٫۲ درصد بیشتر بود."
+      },
+      "details": {
+        "de": "Destatis meldete 45,9 Millionen Erwerbstätige. Die Veröffentlichung weist außerdem aus, dass Ergebnisse ab dem ersten Quartal 2024 im Rahmen der turnusmäßigen VGR-Überarbeitung revidiert wurden; die Revision wird daher ausdrücklich vom Ereigniszeitraum getrennt.",
+        "en": "Destatis reported 45.9 million employed people. The release also states that results from the first quarter of 2024 were revised as part of the regular national-accounts revision; the revision is therefore separated explicitly from the reference period.",
+        "fa": "دستاتیس ۴۵٫۹ میلیون شاغل را گزارش کرد. این انتشار همچنین می‌گوید نتایج از سه‌ماهه اول ۲۰۲۴ در بازنگری دوره‌ای حساب‌های ملی اصلاح شده‌اند؛ بنابراین بازنگری از دوره رویداد جدا ثبت شده است."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/02/PD25_062_13321.html",
+          "name2": "Destatis",
+          "publishedAt": "2025-02-14",
+          "accessedAt": "2026-12-31",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20250214-KAPRES25-7",
+      "archive": 7,
+      "eventDate": "2025-02-14",
+      "publicationDate": "2025-02-14",
+      "verifiedDate": "2026-12-31",
+      "caseId": "KAPRES25",
+      "eventType": "procedure",
+      "institution": "Bundesnetzagentur",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Kapazitätsreserve Strom",
+          "en": "Electricity capacity reserve",
+          "fa": "ذخیره ظرفیت برق"
+        }
+      ],
+      "title": {
+        "de": "Bundesnetzagentur leitet Verfahren zur Kapazitätsreserve ein",
+        "en": "Federal Network Agency opens capacity-reserve procedure",
+        "fa": "آژانس شبکه فدرال روند ذخیره ظرفیت را آغاز کرد"
+      },
+      "summary": {
+        "de": "Die Bundesnetzagentur leitete am 14. Februar 2025 ein Festlegungsverfahren zur Anpassung des Gebotstermins der Kapazitätsreserve-Ausschreibung ein.",
+        "en": "On 14 February 2025, the Federal Network Agency opened a determination procedure to adjust the bidding date for the capacity-reserve tender.",
+        "fa": "آژانس شبکه فدرال در ۱۴ فوریه ۲۰۲۵ روند تعیین مقررات برای تغییر زمان پیشنهاددهی مناقصه ذخیره ظرفیت را آغاز کرد."
+      },
+      "details": {
+        "de": "Ziel war die Verschiebung des Gebotstermins vom 1. April 2025 auf den 1. Dezember 2025. Der Datensatz dokumentiert die Einleitung eines Verfahrens und keine bereits getroffene endgültige Festlegung.",
+        "en": "The aim was to move the bidding date from 1 April 2025 to 1 December 2025. This record documents the opening of a procedure, not a final determination already made.",
+        "fa": "هدف، انتقال زمان پیشنهاددهی از ۱ آوریل ۲۰۲۵ به ۱ دسامبر ۲۰۲۵ بود. این رکورد آغاز روند را ثبت می‌کند، نه تصمیم نهایی اتخاذشده را."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesnetzagentur",
+          "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/KapRes/verfahren_table.html",
+          "name2": "Bundesnetzagentur",
+          "publishedAt": "2025-02-14",
+          "accessedAt": "2026-12-31",
           "type": "primary",
           "linkStatus": "HTTP 200"
         }
