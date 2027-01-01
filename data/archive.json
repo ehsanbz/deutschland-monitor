@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Berlin",
-  "asOf": "2026-12-31",
-  "reviewedAt": "2026-12-31",
+  "asOf": "2027-01-01",
+  "reviewedAt": "2027-01-01",
   "coverage": {
     "start": "2025-01-01",
     "mode": "selective",
-    "next": "2025-02-15"
+    "next": "2025-02-22"
   },
   "states": [
     "Schleswig-Holstein",
@@ -4756,6 +4756,241 @@
           "name2": "Bundesnetzagentur",
           "publishedAt": "2025-02-14",
           "accessedAt": "2026-12-31",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20270101-BASIS27-3",
+      "archive": 3,
+      "eventDate": "2027-01-01",
+      "publicationDate": "2026-12-22",
+      "verifiedDate": "2027-01-01",
+      "caseId": "BASIS27",
+      "eventType": "implementation",
+      "institution": "Deutsche Bundesbank",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Basiszinssatz",
+          "en": "Statutory base rate",
+          "fa": "نرخ پایه قانونی"
+        }
+      ],
+      "title": {
+        "de": "Basiszinssatz steigt zum 1. Januar 2027 auf 2,02 Prozent",
+        "en": "Statutory base rate rises to 2.02% on 1 January 2027",
+        "fa": "نرخ پایه قانونی از ۱ ژانویه ۲۰۲۷ به ۲٫۰۲ درصد افزایش یافت"
+      },
+      "summary": {
+        "de": "Der Basiszinssatz nach § 247 BGB beträgt seit dem 1. Januar 2027 2,02 Prozent statt zuvor 1,52 Prozent.",
+        "en": "The statutory base rate under section 247 of the German Civil Code has been 2.02% since 1 January 2027, up from 1.52%.",
+        "fa": "نرخ پایه قانونی بر اساس ماده ۲۴۷ قانون مدنی آلمان از ۱ ژانویه ۲۰۲۷، ۲٫۰۲ درصد است و پیش‌تر ۱٫۵۲ درصد بود."
+      },
+      "details": {
+        "de": "Die Bundesbank veröffentlichte die Anpassung am 22. Dezember 2026; der maßgebliche Gültigkeitsbeginn ist der 1. Januar 2027. Der Satz dient insbesondere als Grundlage für Verzugszinsen.",
+        "en": "The Bundesbank announced the adjustment on 22 December 2026; the effective date is 1 January 2027. The rate is used in particular as a basis for default interest.",
+        "fa": "بانک مرکزی آلمان تغییر را ۲۲ دسامبر ۲۰۲۶ اعلام کرد؛ تاریخ اعتبار آن ۱ ژانویه ۲۰۲۷ است. این نرخ به‌ویژه مبنای محاسبه بهره دیرکرد است."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Deutsche Bundesbank",
+          "url": "https://www.bundesbank.de/de/presse/pressemitteilungen/bekanntgabe-des-basiszinssatzes-zum-1-januar-2027-anpassung-auf-2-02--1019710",
+          "publishedAt": "2026-12-22",
+          "accessedAt": "2027-01-01",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20270101-PFLEGE27-8",
+      "archive": 8,
+      "eventDate": "2027-01-01",
+      "publicationDate": "2027-01-01",
+      "verifiedDate": "2027-01-01",
+      "caseId": "PFLEGE27",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Pflegeversicherung",
+          "en": "Long-term care insurance",
+          "fa": "بیمه مراقبت بلندمدت"
+        }
+      ],
+      "title": {
+        "de": "Pflegeneuordnungsgesetz tritt in Kraft",
+        "en": "Long-term-care reorganisation law enters into force",
+        "fa": "قانون بازتنظیم بیمه مراقبت لازم‌الاجرا شد"
+      },
+      "summary": {
+        "de": "Das Pflegeneuordnungsgesetz ist am 1. Januar 2027 in Kraft getreten.",
+        "en": "The Long-Term Care Reorganisation Act entered into force on 1 January 2027.",
+        "fa": "قانون بازتنظیم بیمه مراقبت در ۱ ژانویه ۲۰۲۷ لازم‌الاجرا شد."
+      },
+      "details": {
+        "de": "Die Bundesregierung nennt die finanzielle Stabilisierung der Pflegeversicherung, stärkere Unterstützung der Pflege zu Hause und Entlastung pflegender Angehöriger als Ziele. Für Pflegegrad 1 wird der bisherige Entlastungsbetrag mit einer Übergangsregelung neu ausgerichtet.",
+        "en": "The federal government identifies financial stabilisation of long-term-care insurance, stronger support for home care and relief for family carers as aims. For care grade 1, the former relief allowance is reoriented with a transitional rule.",
+        "fa": "دولت فدرال اهداف را تثبیت مالی بیمه مراقبت، حمایت بیشتر از مراقبت در خانه و کمک به مراقبان خانوادگی اعلام می‌کند. برای سطح مراقبتی ۱، کمک‌هزینه قبلی با مقررات انتقالی بازتنظیم شده است."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/pflegeneuordnungsgesetz-2454862",
+          "publishedAt": "2027-01-01",
+          "accessedAt": "2027-01-01",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20270101-BAURECHT27-10",
+      "archive": 10,
+      "eventDate": "2027-01-01",
+      "publicationDate": "2027-01-01",
+      "verifiedDate": "2027-01-01",
+      "caseId": "BAURECHT27",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Bau- und Raumordnungsrecht",
+          "en": "Building and spatial-planning law",
+          "fa": "حقوق ساخت‌وساز و برنامه‌ریزی فضایی"
+        }
+      ],
+      "title": {
+        "de": "Novelle des Baugesetzbuchs tritt in Kraft",
+        "en": "Building Code reform enters into force",
+        "fa": "اصلاح قانون ساخت‌وساز لازم‌الاجرا شد"
+      },
+      "summary": {
+        "de": "Die Novelle des Baugesetzbuchs und des Raumordnungsgesetzes ist überwiegend am 1. Januar 2027 in Kraft getreten.",
+        "en": "The amendments to the Building Code and Spatial Planning Act largely entered into force on 1 January 2027.",
+        "fa": "اصلاحات قانون ساخت‌وساز و قانون برنامه‌ریزی فضایی عمدتاً از ۱ ژانویه ۲۰۲۷ لازم‌الاجرا شدند."
+      },
+      "details": {
+        "de": "Die Reform soll Planungs- und Genehmigungsverfahren beschleunigen, kommunale Wohnungsbauinstrumente stärken und Verfahren digitalisieren. Die Veröffentlichung dokumentiert den Beginn der Umsetzung, nicht den ursprünglichen Gesetzgebungsbeschluss.",
+        "en": "The reform is intended to accelerate planning and approval procedures, strengthen municipal housing instruments and digitise procedures. The publication documents implementation, not the original legislative vote.",
+        "fa": "هدف اصلاحات تسریع روندهای برنامه‌ریزی و صدور مجوز، تقویت ابزارهای ساخت مسکن شهری و دیجیتالی‌کردن روندهاست. این انتشار آغاز اجرا را ثبت می‌کند، نه رأی‌گیری اولیه قانون‌گذاری را."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/staedtebau-reform-wohnungsbau-2433256",
+          "publishedAt": "2027-01-01",
+          "accessedAt": "2027-01-01",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20250220-HOSPITALITY25-3",
+      "archive": 3,
+      "eventDate": "2025-02-20",
+      "publicationDate": "2025-02-20",
+      "verifiedDate": "2027-01-01",
+      "caseId": "HOSPITALITY25",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Gastgewerbeumsatz",
+          "en": "Hospitality turnover",
+          "fa": "گردش مالی صنعت مهمان‌نوازی"
+        }
+      ],
+      "title": {
+        "de": "Gastgewerbeumsatz 2024 real um 2,6 Prozent gesunken",
+        "en": "Hospitality turnover fell 2.6% in real terms in 2024",
+        "fa": "گردش مالی واقعی صنعت مهمان‌نوازی در ۲۰۲۴، ۲٫۶ درصد کاهش یافت"
+      },
+      "summary": {
+        "de": "Das Gastgewerbe erzielte 2024 real 2,6 Prozent weniger Umsatz als 2023; nominal stieg der Umsatz um 0,6 Prozent.",
+        "en": "In 2024, hospitality turnover was 2.6% lower in real terms than in 2023, while nominal turnover rose by 0.6%.",
+        "fa": "گردش مالی صنعت مهمان‌نوازی در ۲۰۲۴ از نظر واقعی ۲٫۶ درصد کمتر از ۲۰۲۳ و از نظر اسمی ۰٫۶ درصد بیشتر بود."
+      },
+      "details": {
+        "de": "Die Zahlen waren vorläufig. Destatis stellte außerdem fest, dass das Jahresergebnis unter der am 21. Januar 2025 veröffentlichten Schätzung lag. Berichtszeitraum und Veröffentlichungsdatum werden getrennt geführt.",
+        "en": "The figures were provisional. Destatis also stated that the annual result was below the estimate published on 21 January 2025. Reference period and publication date are kept separate.",
+        "fa": "این ارقام موقت بودند. دستاتیس همچنین اعلام کرد نتیجه سالانه از برآورد منتشرشده در ۲۱ ژانویه ۲۰۲۵ کمتر بود. دوره گزارش و تاریخ انتشار جدا ثبت شده‌اند."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/02/PD25_065_45213.html",
+          "publishedAt": "2025-02-20",
+          "accessedAt": "2027-01-01",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20250221-ENERGY25-7",
+      "archive": 7,
+      "eventDate": "2025-02-21",
+      "publicationDate": "2025-02-24",
+      "verifiedDate": "2027-01-01",
+      "caseId": "ENERGY25",
+      "eventType": "enactment",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Strommarkt und erneuerbare Energien",
+          "en": "Electricity market and renewable energy",
+          "fa": "بازار برق و انرژی‌های تجدیدپذیر"
+        }
+      ],
+      "title": {
+        "de": "Gesetz zur Vermeidung temporärer Erzeugungsüberschüsse verkündet",
+        "en": "Law to prevent temporary generation surpluses promulgated",
+        "fa": "قانون جلوگیری از مازاد موقت تولید ابلاغ شد"
+      },
+      "summary": {
+        "de": "Das Gesetz zur Änderung des Energiewirtschaftsrechts zur Vermeidung temporärer Erzeugungsüberschüsse wurde am 21. Februar 2025 verkündet.",
+        "en": "The law amending energy-market legislation to prevent temporary generation surpluses was promulgated on 21 February 2025.",
+        "fa": "قانون اصلاح حقوق انرژی برای جلوگیری از مازاد موقت تولید در ۲۱ فوریه ۲۰۲۵ ابلاغ شد."
+      },
+      "details": {
+        "de": "Das Gesetz sieht unter anderem eine stärkere Marktintegration erneuerbarer Anlagen und Änderungen bei negativen Preisen vor. Die DIP-Angabe trennt Gesetzesdatum, Verkündung und Inkrafttreten; hier wird nur die Verkündung als dokumentiertes Ereignis erfasst.",
+        "en": "The law provides, among other things, for stronger market integration of renewable installations and changes concerning negative prices. The DIP record separates the law date, promulgation and entry into force; this record captures only the documented promulgation.",
+        "fa": "این قانون از جمله ادغام بیشتر نیروگاه‌های تجدیدپذیر در بازار و تغییراتی درباره قیمت‌های منفی را پیش‌بینی می‌کند. رکورد DIP تاریخ قانون، ابلاغ و لازم‌الاجرا شدن را جدا می‌کند؛ اینجا فقط ابلاغ ثبت شده است."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Deutscher Bundestag · DIP",
+          "url": "https://dip.bundestag.de/vorgang/gesetz-zur-%C3%A4nderung-des-energiewirtschaftsrechts-zur-vermeidung-von-temporaren-erzeugungsuberschusse/318835",
+          "publishedAt": "2025-02-24",
+          "accessedAt": "2027-01-01",
           "type": "primary",
           "linkStatus": "HTTP 200"
         }
