@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "timezone": "Europe/Berlin",
-  "asOf": "2027-01-01",
-  "reviewedAt": "2027-01-01",
+  "asOf": "2027-01-02",
+  "reviewedAt": "2027-01-02",
   "coverage": {
     "start": "2025-01-01",
     "mode": "selective",
-    "next": "2025-02-22"
+    "next": "2025-03-01"
   },
   "states": [
     "Schleswig-Holstein",
@@ -4991,6 +4991,288 @@
           "url": "https://dip.bundestag.de/vorgang/gesetz-zur-%C3%A4nderung-des-energiewirtschaftsrechts-zur-vermeidung-von-temporaren-erzeugungsuberschusse/318835",
           "publishedAt": "2025-02-24",
           "accessedAt": "2027-01-01",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20270101-EWA27-8",
+      "archive": 8,
+      "eventDate": "2027-01-01",
+      "publicationDate": "2027-01-01",
+      "verifiedDate": "2027-01-02",
+      "caseId": "EWA27",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Digitale Wohnsitzanmeldung",
+          "en": "Digital residence registration",
+          "fa": "ثبت دیجیتال محل سکونت"
+        }
+      ],
+      "title": {
+        "de": "Wohnungsanmeldung bundesweit digital möglich",
+        "en": "Residence registration becomes available online nationwide",
+        "fa": "ثبت محل سکونت در سراسر کشور دیجیتال شد"
+      },
+      "summary": {
+        "de": "Die IT-Komponentenverordnung ist am 1. Januar 2027 in Kraft getreten und schafft die Grundlage für ein bundesweites Online-Angebot zur An- und Ummeldung einer Wohnung.",
+        "en": "The IT Components Regulation entered into force on 1 January 2027 and provides the basis for a nationwide online service for registering or re-registering a residence.",
+        "fa": "آیین‌نامه اجزای فناوری اطلاعات از ۱ ژانویه ۲۰۲۷ لازم‌الاجرا شد و مبنای ارائه سراسری خدمت آنلاین ثبت یا تغییر محل سکونت است."
+      },
+      "details": {
+        "de": "Der Onlinedienst wurde von Hamburg nach dem Einer-für-Alle-Prinzip entwickelt und soll die Haupt- oder alleinige Wohnung vollständig digital an- und ummeldbar machen. Der Datensatz dokumentiert den Start der Rechtsgrundlage und nicht die technische Verfügbarkeit jeder einzelnen Meldebehörde.",
+        "en": "Hamburg developed the service under the one-for-all principle; it is intended to make registration of a main or sole residence fully digital. This record documents the legal basis, not technical availability at every individual registration office.",
+        "fa": "این خدمت را هامبورگ بر اساس اصل «یکی برای همه» توسعه داده است و هدف آن ثبت کامل دیجیتال محل سکونت اصلی یا تنها محل سکونت است. رکورد آغاز مبنای حقوقی را ثبت می‌کند، نه دسترسی فنی در تک‌تک ادارات."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/digitale-wohnsitz-anmeldung-2459770",
+          "publishedAt": "2027-01-01",
+          "accessedAt": "2027-01-02",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20270101-WOHNGELD27-8",
+      "archive": 8,
+      "eventDate": "2027-01-01",
+      "publicationDate": "2027-01-01",
+      "verifiedDate": "2027-01-02",
+      "caseId": "WOHNGELD27",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Wohngeld und Verwaltungsvereinfachung",
+          "en": "Housing benefit and administrative simplification",
+          "fa": "کمک‌هزینه مسکن و ساده‌سازی اداری"
+        }
+      ],
+      "title": {
+        "de": "Neues Wohngeldgesetz tritt in Kraft",
+        "en": "New housing-benefit law enters into force",
+        "fa": "قانون جدید کمک‌هزینه مسکن لازم‌الاجرا شد"
+      },
+      "summary": {
+        "de": "Das neue Wohngeldgesetz ist am 1. Januar 2027 in Kraft getreten; Antragsverfahren und Prüfungen werden vereinfacht.",
+        "en": "The new housing-benefit law entered into force on 1 January 2027; application procedures and checks are simplified.",
+        "fa": "قانون جدید کمک‌هزینه مسکن در ۱ ژانویه ۲۰۲۷ لازم‌الاجرا شد و روند درخواست و بررسی ساده‌تر می‌شود."
+      },
+      "details": {
+        "de": "Die für 2027 zunächst vorgesehene vollständige Kürzung wird nicht umgesetzt; die turnusmäßige Erhöhung des Wohngeldes wird jedoch einmalig ausgesetzt. Die Änderungen entlasten Wohngeldbehörden und vereinfachen Nachweise.",
+        "en": "The full cut initially planned for 2027 is not implemented, but the scheduled housing-benefit increase is suspended once. The changes reduce the workload of housing-benefit authorities and simplify evidence requirements.",
+        "fa": "کاهش کامل برنامه‌ریزی‌شده برای ۲۰۲۷ اجرا نمی‌شود، اما افزایش دوره‌ای کمک‌هزینه یک‌بار متوقف می‌شود. تغییرات بار ادارات را کم و ارائه مدارک را ساده‌تر می‌کند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/schwerpunkte/wirksam-regieren/neuordnung-wohngeld-2445796",
+          "publishedAt": "2027-01-01",
+          "accessedAt": "2027-01-02",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20270101-FUELCAP27-2",
+      "archive": 2,
+      "eventDate": "2027-01-01",
+      "publicationDate": "2027-01-01",
+      "verifiedDate": "2027-01-02",
+      "caseId": "FUELCAP27",
+      "eventType": "implementation",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Kraftstoffpreise und Marktaufsicht",
+          "en": "Fuel prices and market oversight",
+          "fa": "قیمت سوخت و نظارت بازار"
+        }
+      ],
+      "title": {
+        "de": "Kraftstoffhöchstpreisverordnung tritt in Kraft",
+        "en": "Fuel price cap regulation enters into force",
+        "fa": "آیین‌نامه سقف قیمت سوخت لازم‌الاجرا شد"
+      },
+      "summary": {
+        "de": "Die Kraftstoffhöchstpreisverordnung ist am 1. Januar 2027 in Kraft getreten; erstmals sollen am 6. Januar Höchstpreise gelten.",
+        "en": "The fuel price cap regulation entered into force on 1 January 2027; maximum prices are to apply for the first time on 6 January.",
+        "fa": "آیین‌نامه سقف قیمت سوخت در ۱ ژانویه ۲۰۲۷ لازم‌الاجرا شد و نخستین سقف‌ها قرار است از ۶ ژانویه اعمال شوند."
+      },
+      "details": {
+        "de": "Die Markttransparenzstelle ermittelt die Höchstpreise ab 5. Januar werktäglich. Das Gesetz ist bereits am 23. Dezember 2026 in Kraft getreten; Verordnung, Ermächtigung und tatsächlicher Beginn der Preisobergrenze werden getrennt ausgewiesen.",
+        "en": "The Market Transparency Unit will calculate maximum prices on working days from 5 January. The enabling law entered into force on 23 December 2026; the regulation, authorisation and actual start of the cap are kept separate.",
+        "fa": "مرکز شفافیت بازار از ۵ ژانویه در روزهای کاری سقف‌ها را محاسبه می‌کند. قانون مجوزدهنده در ۲۳ دسامبر ۲۰۲۶ لازم‌الاجرا شده بود؛ آیین‌نامه، اختیار قانونی و شروع واقعی سقف جدا ثبت شده‌اند."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/service/fragen-und-anworten/spritpreisdeckel-beschlossen-2463468",
+          "publishedAt": "2027-01-01",
+          "accessedAt": "2027-01-02",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20270102-IRANSEC27-5",
+      "archive": 5,
+      "eventDate": "2027-01-02",
+      "publicationDate": "2027-01-02",
+      "verifiedDate": "2027-01-02",
+      "caseId": "IRANSEC27",
+      "eventType": "decision",
+      "institution": "Bundesregierung",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Sicherheitskabinett und regionale Lage",
+          "en": "Security cabinet and regional situation",
+          "fa": "کابینه امنیتی و وضعیت منطقه"
+        }
+      ],
+      "title": {
+        "de": "Sicherheitskabinett berät Lage nach Militärschlägen gegen Iran",
+        "en": "Security cabinet discusses situation after military strikes against Iran",
+        "fa": "کابینه امنیتی وضعیت پس از حملات نظامی علیه ایران را بررسی کرد"
+      },
+      "summary": {
+        "de": "Bundeskanzler Friedrich Merz berief am 2. Januar 2027 eine Telefonkonferenz des Sicherheitskabinetts zur Lage nach den Militärschlägen der USA und Israels gegen Iran ein.",
+        "en": "On 2 January 2027, Chancellor Friedrich Merz convened a security-cabinet call on the situation after US and Israeli military strikes against Iran.",
+        "fa": "فریدریش مرتس، صدراعظم آلمان، در ۲ ژانویه ۲۰۲۷ برای بررسی وضعیت پس از حملات نظامی آمریکا و اسرائیل به ایران نشست تلفنی کابینه امنیتی را تشکیل داد."
+      },
+      "details": {
+        "de": "Besprochen wurden operative und diplomatische Schritte, der Schutz deutscher Staatsangehöriger und Botschaftsangehöriger sowie Auswirkungen auf den Energiemarkt und die innere Sicherheit. Die Veröffentlichung dokumentiert Beratungen und vereinbarte Schritte, nicht eine parlamentarische Entscheidung oder einen Militäreinsatz Deutschlands.",
+        "en": "The discussion covered operational and diplomatic steps, protection of German citizens and embassy staff, and effects on energy markets and internal security. The release documents consultations and agreed steps, not a parliamentary decision or a German military deployment.",
+        "fa": "موضوعات شامل گام‌های عملیاتی و دیپلماتیک، حفاظت از شهروندان و کارکنان سفارت آلمان، و پیامدهای بازار انرژی و امنیت داخلی بود. این انتشار مشورت و گام‌های توافق‌شده را ثبت می‌کند، نه تصمیم پارلمان یا اعزام نظامی آلمان."
+      },
+      "importance": 2,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Bundesregierung",
+          "url": "https://www.bundesregierung.de/breg-de/suche/telefonkonferenz-des-sicherheitskabinetts-zur-lage-nach-den-militaerschlaegen-der-usa-und-israels-gegen-den-iran-2467952",
+          "publishedAt": "2027-01-02",
+          "accessedAt": "2027-01-02",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20250224-MUTTERSCHUTZ25-8",
+      "archive": 8,
+      "eventDate": "2025-02-24",
+      "publicationDate": "2025-02-27",
+      "verifiedDate": "2027-01-02",
+      "caseId": "MUTTERSCHUTZ25",
+      "eventType": "enactment",
+      "institution": "Bundestag",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Mutterschutz nach Fehlgeburt",
+          "en": "Maternity protection after miscarriage",
+          "fa": "حمایت زایمان پس از سقط جنین"
+        }
+      ],
+      "title": {
+        "de": "Mutterschutzanpassungsgesetz wird verkündet",
+        "en": "Maternity Protection Adjustment Act is promulgated",
+        "fa": "قانون اصلاح حمایت زایمان ابلاغ شد"
+      },
+      "summary": {
+        "de": "Das Mutterschutzanpassungsgesetz wurde am 24. Februar 2025 verkündet.",
+        "en": "The Maternity Protection Adjustment Act was promulgated on 24 February 2025.",
+        "fa": "قانون اصلاح حمایت زایمان در ۲۴ فوریه ۲۰۲۵ ابلاغ شد."
+      },
+      "details": {
+        "de": "Das Gesetz sieht gestaffelte Mutterschutzfristen nach einer Fehlgeburt ab der 13. Schwangerschaftswoche vor. Es tritt am 1. Juni 2025 in Kraft; Verkündung und spätere Umsetzung werden getrennt ausgewiesen.",
+        "en": "The law provides graduated maternity-protection periods after a miscarriage from the 13th week of pregnancy. It enters into force on 1 June 2025; promulgation and later implementation are kept separate.",
+        "fa": "قانون پس از سقط جنین از هفته ۱۳ بارداری دوره‌های مرحله‌ای حمایت زایمان را پیش‌بینی می‌کند. قانون از ۱ ژوئن ۲۰۲۵ اجرا می‌شود و ابلاغ از اجرای بعدی جدا ثبت شده است."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Deutscher Bundestag · DIP",
+          "url": "https://dip.bundestag.de/vorgang/gesetz-zur-anpassung-des-mutterschutzgesetzes-und-weiterer-gesetze---anspruch-auf-mutterschutzfriste/318771",
+          "publishedAt": "2025-02-27",
+          "accessedAt": "2027-01-02",
+          "type": "primary",
+          "linkStatus": "HTTP 200"
+        }
+      ]
+    },
+    {
+      "id": "DE-20250228-CPI25-3",
+      "archive": 3,
+      "eventDate": "2025-02-28",
+      "publicationDate": "2025-02-28",
+      "verifiedDate": "2027-01-02",
+      "caseId": "CPI25",
+      "eventType": "statistics",
+      "institution": "Destatis",
+      "country": "DE",
+      "topics": [
+        {
+          "de": "Inflation Februar 2025",
+          "en": "Inflation February 2025",
+          "fa": "تورم فوریه ۲۰۲۵"
+        }
+      ],
+      "title": {
+        "de": "Inflation im Februar 2025 voraussichtlich bei 2,3 Prozent",
+        "en": "Inflation provisionally estimated at 2.3% in February 2025",
+        "fa": "تورم فوریه ۲۰۲۵ به‌طور موقت ۲٫۳ درصد برآورد شد"
+      },
+      "summary": {
+        "de": "Destatis schätzte die Inflationsrate im Februar 2025 vorläufig auf 2,3 Prozent gegenüber dem Vorjahresmonat und 0,4 Prozent gegenüber Januar.",
+        "en": "Destatis provisionally estimated February 2025 inflation at 2.3% year on year and 0.4% compared with January.",
+        "fa": "دستاتیس تورم فوریه ۲۰۲۵ را به‌طور موقت ۲٫۳ درصد نسبت به سال قبل و ۰٫۴ درصد نسبت به ژانویه برآورد کرد."
+      },
+      "details": {
+        "de": "Die Kerninflation ohne Nahrungsmittel und Energie wurde vorläufig mit 2,6 Prozent angegeben. Es handelt sich um ein vorläufiges Ergebnis; ein endgültiger Monatswert ist davon zu unterscheiden.",
+        "en": "Core inflation excluding food and energy was provisionally given as 2.6%. This is a provisional result and should be distinguished from the final monthly figure.",
+        "fa": "تورم هسته بدون غذا و انرژی به‌طور موقت ۲٫۶ درصد اعلام شد. این نتیجه موقت است و باید از رقم نهایی ماهانه جدا دانسته شود."
+      },
+      "importance": 1,
+      "verificationStatus": "verified",
+      "provenance": "Editorial review of official primary source",
+      "revisionHistory": [],
+      "sources": [
+        {
+          "name": "Destatis",
+          "url": "https://www.destatis.de/DE/Presse/Pressemitteilungen/2025/02/PD25_080_611.html",
+          "publishedAt": "2025-02-28",
+          "accessedAt": "2027-01-02",
           "type": "primary",
           "linkStatus": "HTTP 200"
         }
